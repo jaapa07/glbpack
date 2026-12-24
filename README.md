@@ -7,13 +7,17 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`personagens_anime`](personagens_anime) | Lutadores adultos em estilo anime de batalha | 1 de 8 |
 | [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande | 0 de 11 |
 | [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 0 de 2 |
-| [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 0 de 6 |
+| [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 1 de 6 |
 | [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 0 de 21 |
 | [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 0 de 19 |
 
 ## [Personagens anime](personagens_anime)
 
 <a href="personagens_anime"><img src="previas/mini/guerreiro_solar.jpg" width="130" alt="Guerreiro solar" title="Guerreiro solar"></a>
+
+## [Cenário](cenario)
+
+<a href="cenario"><img src="previas/mini/caixa_de_madeira.jpg" width="130" alt="Caixa de madeira" title="Caixa de madeira"></a>
 
 ## Direitos
 
