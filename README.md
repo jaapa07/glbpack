@@ -1,25 +1,30 @@
 # glbpack
 
-Set 3D em estilo anime de batalha, com personagens e itens originais em GLB.
+Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, nome e medida.
 
-## Guerreiros
+| Pasta | O que tem | Prontas |
+| --- | --- | --- |
+| [`personagens_anime`](personagens_anime) | Lutadores adultos em estilo anime de batalha | 1 de 8 |
+| [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande | 0 de 11 |
+| [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 0 de 2 |
+| [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 0 de 6 |
+| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 0 de 21 |
+| [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 0 de 19 |
 
-### Guerreiro solar
+## [Personagens anime](personagens_anime)
 
-Luta com a força do sol: cabelo branco de pontas douradas, túnica branca e ouro. [`guerreiros/guerreiro_solar.glb`](guerreiros/guerreiro_solar.glb): 1,85 m de altura, 60 mil triângulos, 2,5 MB.
-
-![Guerreiro solar](previas/guerreiro_solar.jpg)
+<a href="personagens_anime"><img src="previas/mini/guerreiro_solar.jpg" width="130" alt="Guerreiro solar" title="Guerreiro solar"></a>
 
 ## Como usar
 
-- Cada arquivo tem uma malha, um material PBR e a textura embutida (2048 × 2048).
+- Cada arquivo tem material PBR e textura embutida (2048 × 2048).
 - Medidas em metros, eixo Y para cima, frente virada para +Z, origem no chão e no centro.
 - Os personagens não têm esqueleto nem animação. Para animar, é preciso fazer o rig antes (Blender, por exemplo).
 
 ```js
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
-const { scene: guerreiro } = await new GLTFLoader().loadAsync('guerreiros/guerreiro_solar.glb');
+const { scene: guerreiro } = await new GLTFLoader().loadAsync('personagens_anime/guerreiro_solar.glb');
 cena.add(guerreiro);
 ```
 
