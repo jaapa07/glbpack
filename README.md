@@ -5,7 +5,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | Pasta | O que tem | Prontas |
 | --- | --- | --- |
 | [`personagens_anime`](personagens_anime) | Lutadores adultos em estilo anime de batalha | 4 de 8 |
-| [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande | 2 de 11 |
+| [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande | 3 de 11 |
 | [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 0 de 2 |
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 1 de 6 |
@@ -26,6 +26,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 <a href="personagens_chibi"><img src="previas/mini/chibi_barbaro.jpg" width="130" alt="Chibi bárbaro" title="Chibi bárbaro"></a>
 <a href="personagens_chibi"><img src="previas/mini/chibi_cavaleiro_do_gelo.jpg" width="130" alt="Chibi cavaleiro do gelo" title="Chibi cavaleiro do gelo"></a>
+<a href="personagens_chibi"><img src="previas/mini/chibi_serpente.jpg" width="130" alt="Chibi serpente" title="Chibi serpente"></a>
 
 ## [Personagens do Explorer](personagens_explorer)
 

@@ -1,6 +1,6 @@
 # Personagens chibi
 
-Versões em miniatura, de cabeça grande. Prontas: 2 de 11.
+Versões em miniatura, de cabeça grande. Prontas: 3 de 11.
 
 Clique na imagem para ver a peça de todos os lados e no nome para abrir o arquivo.
 
@@ -8,6 +8,7 @@ Clique na imagem para ver a peça de todos os lados e no nome para abrir o arqui
 <tr>
 <td align="center" valign="top" width="25%"><a href="../previas/chibi_barbaro.jpg"><img src="../previas/mini/chibi_barbaro.jpg" width="190" alt="Chibi bárbaro"></a><br><a href="chibi_barbaro.glb"><b>Chibi bárbaro</b></a><br><sub>cabelo vermelho, pintura de guerra e armadura de escamas<br>1,20 m, 60 mil triângulos, 2,7 MB</sub></td>
 <td align="center" valign="top" width="25%"><a href="../previas/chibi_cavaleiro_do_gelo.jpg"><img src="../previas/mini/chibi_cavaleiro_do_gelo.jpg" width="190" alt="Chibi cavaleiro do gelo"></a><br><a href="chibi_cavaleiro_do_gelo.glb"><b>Chibi cavaleiro do gelo</b></a><br><sub>armadura escura com cristais de gelo e gola de pele<br>1,20 m, 60 mil triângulos, 2,7 MB</sub></td>
+<td align="center" valign="top" width="25%"><a href="../previas/chibi_serpente.jpg"><img src="../previas/mini/chibi_serpente.jpg" width="190" alt="Chibi serpente"></a><br><a href="chibi_serpente.glb"><b>Chibi serpente</b></a><br><sub>armadura de escamas verdes e faixa roxa<br>1,18 m, 60 mil triângulos, 2,6 MB</sub></td>
 </tr>
 </table>
 
@@ -20,7 +21,6 @@ Clique na imagem para ver a peça de todos os lados e no nome para abrir o arqui
 - Chibi monge do fogo
 - Chibi paladino
 - Chibi tribal
-- Chibi serpente
 - Chibi vulcão
 
 ---
