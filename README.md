@@ -7,13 +7,24 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`personagens_anime`](personagens_anime) | Lutadores adultos em estilo anime de batalha | 1 de 8 |
 | [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande | 0 de 11 |
 | [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 0 de 2 |
+| [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 1 de 6 |
 | [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 0 de 21 |
 | [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 1 de 19 |
+| [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites | 95 de 95 |
+| [`gratis_da_internet`](gratis_da_internet) | Itens e cenários de esporte de outros autores, com uso grátis | 19 de 19 |
 
 ## [Personagens anime](personagens_anime)
 
 <a href="personagens_anime"><img src="previas/mini/guerreiro_solar.jpg" width="130" alt="Guerreiro solar" title="Guerreiro solar"></a>
+
+## [Personagens do Explorer](personagens_explorer)
+
+<a href="personagens_explorer"><img src="previas/mini/teo_cavaleiro.jpg" width="130" alt="Téo, cavaleiro" title="Téo, cavaleiro"></a>
+<a href="personagens_explorer"><img src="previas/mini/aurora_lanceira.jpg" width="130" alt="Aurora, lanceira" title="Aurora, lanceira"></a>
+<a href="personagens_explorer"><img src="previas/mini/lis_arqueira.jpg" width="130" alt="Lis, arqueira" title="Lis, arqueira"></a>
+<a href="personagens_explorer"><img src="previas/mini/celeste_maga.jpg" width="130" alt="Celeste, maga" title="Celeste, maga"></a>
+<a href="personagens_explorer"><img src="previas/mini/caio_espadachim.jpg" width="130" alt="Caio, espadachim" title="Caio, espadachim"></a>
 
 ## [Cenário](cenario)
 
@@ -23,15 +34,24 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 <a href="objetos"><img src="previas/mini/mochila_de_couro.jpg" width="130" alt="Mochila de couro" title="Mochila de couro"></a>
 
+## [Esportes: feito pelo Claude](feito_pelo_claude)
+
+<a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/fut_camisa10.jpg" width="130" alt="Camisa 10" title="Camisa 10"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/fut_zagueiro.jpg" width="130" alt="Zagueiro" title="Zagueiro"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/fut_volante.jpg" width="130" alt="Volante" title="Volante"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/fut_goleiro.jpg" width="130" alt="Goleiro" title="Goleiro"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/fut_atacante.jpg" width="130" alt="Atacante" title="Atacante"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/ten_regata.jpg" width="130" alt="Tenista de regata" title="Tenista de regata"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/ten_polo.jpg" width="130" alt="Tenista de polo" title="Tenista de polo"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/ten_saque.jpg" width="130" alt="Tenista do coque" title="Tenista do coque"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/ten_voleio.jpg" width="130" alt="Tenista da viseira" title="Tenista da viseira"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/ska_afro.jpg" width="130" alt="Skatista black power" title="Skatista black power"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/ska_franja.jpg" width="130" alt="Skatista de moletom" title="Skatista de moletom"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/ska_bone.jpg" width="130" alt="Skatista de boné" title="Skatista de boné"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/ska_rabo.jpg" width="130" alt="Skatista de rabo de cavalo" title="Skatista de rabo de cavalo"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/ska_loiro.jpg" width="130" alt="Skatista loiro" title="Skatista loiro"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/nev_laranja.jpg" width="130" alt="Snowboarder laranja" title="Snowboarder laranja"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/nev_violeta.jpg" width="130" alt="Snowboarder violeta" title="Snowboarder violeta"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/nev_oliva.jpg" width="130" alt="Snowboarder de gorro" title="Snowboarder de gorro"></a> <a href="feito_pelo_claude"><img src="feito_pelo_claude/previas/personagens/nev_corrida.jpg" width="130" alt="Snowboarder de corrida" title="Snowboarder de corrida"></a>
+
+## [Esportes: grátis da internet](gratis_da_internet)
+
+<a href="gratis_da_internet"><img src="gratis_da_internet/previas/itens/futebol/trofeu_copa.jpg" width="130" alt="Taça" title="Taça"></a> <a href="gratis_da_internet"><img src="gratis_da_internet/previas/itens/tenis/bone_vermelho.jpg" width="130" alt="Boné vermelho" title="Boné vermelho"></a> <a href="gratis_da_internet"><img src="gratis_da_internet/previas/itens/skate/longboard.jpg" width="130" alt="Longboard" title="Longboard"></a> <a href="gratis_da_internet"><img src="gratis_da_internet/previas/itens/snow/bota_snow.jpg" width="130" alt="Bota verde" title="Bota verde"></a> <a href="gratis_da_internet"><img src="gratis_da_internet/previas/itens/snow/gorro.jpg" width="130" alt="Gorro" title="Gorro"></a> <a href="gratis_da_internet"><img src="gratis_da_internet/previas/itens/snow/oculos_2.jpg" width="130" alt="Óculos vermelho fogo" title="Óculos vermelho fogo"></a> <a href="gratis_da_internet"><img src="gratis_da_internet/previas/cenarios/futebol/arquibancada.jpg" width="130" alt="Arquibancada" title="Arquibancada"></a> <a href="gratis_da_internet"><img src="gratis_da_internet/previas/cenarios/tenis/cadeira_juiz.jpg" width="130" alt="Cadeira do juiz" title="Cadeira do juiz"></a>
+
 ## Direitos
 
-**© 2026 Rodrigo. Todos os direitos reservados.** Vale para todas as peças, inclusive as que forem adicionadas depois. Para usar, copiar, modificar ou vender qualquer uma, é preciso ter autorização do autor. Veja o arquivo [LICENSE](LICENSE).
+**© 2026 Rodrigo. Todos os direitos reservados.** Vale para todas as peças, inclusive as que forem adicionadas depois. Para usar, copiar, modificar ou vender qualquer uma, é preciso ter autorização do autor. Veja o arquivo [LICENSE](LICENSE). A exceção é a pasta [`gratis_da_internet`](gratis_da_internet): as peças dela são de outros autores, com licença CC BY 4.0.
 
 ## Como usar
 
 - Cada arquivo tem material PBR e textura embutida (2048 × 2048).
 - Medidas em metros, eixo Y para cima, frente virada para +Z, origem no chão e no centro.
 - Os personagens não têm esqueleto nem animação. Para animar, é preciso fazer o rig antes (Blender, por exemplo).
+- Os personagens de esporte já têm esqueleto, rosto e movimentos: veja [COMO_USAR.md](feito_pelo_claude/COMO_USAR.md).
 
 ```js
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
