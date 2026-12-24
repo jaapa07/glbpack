@@ -17,10 +17,10 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 ## [Personagens anime](personagens_anime)
 
-<a href="personagens_anime"><img src="previas/mini/guerreiro_solar.jpg" width="130" alt="Guerreiro solar" title="Guerreiro solar"></a>
 <a href="personagens_anime"><img src="previas/mini/guerreiro_dourado.jpg" width="130" alt="Guerreiro dourado" title="Guerreiro dourado"></a>
 <a href="personagens_anime"><img src="previas/mini/guerreiro_flamejante.jpg" width="130" alt="Guerreiro flamejante" title="Guerreiro flamejante"></a>
 <a href="personagens_anime"><img src="previas/mini/guerreiro_do_raio.jpg" width="130" alt="Guerreiro do raio" title="Guerreiro do raio"></a>
+<a href="personagens_anime"><img src="previas/mini/guerreiro_solar.jpg" width="130" alt="Guerreiro solar" title="Guerreiro solar"></a>
 
 ## [Personagens chibi](personagens_chibi)
 
