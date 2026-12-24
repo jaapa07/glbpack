@@ -9,7 +9,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 0 de 2 |
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 1 de 6 |
-| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 0 de 21 |
+| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 4 de 21 |
 | [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 1 de 19 |
 | [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 271 arquivos |
 | [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites | 95 de 95 |
@@ -30,6 +30,13 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 ## [Cenário](cenario)
 
 <a href="cenario"><img src="previas/mini/caixa_de_madeira.jpg" width="130" alt="Caixa de madeira" title="Caixa de madeira"></a>
+
+## [Armas e acessórios](armas)
+
+<a href="armas"><img src="previas/mini/espada_de_lava.jpg" width="130" alt="Espada de lava" title="Espada de lava"></a>
+<a href="armas"><img src="previas/mini/espada_do_raio.jpg" width="130" alt="Espada do raio" title="Espada do raio"></a>
+<a href="armas"><img src="previas/mini/machado_de_gelo.jpg" width="130" alt="Machado de gelo" title="Machado de gelo"></a>
+<a href="armas"><img src="previas/mini/escudo_do_paladino.jpg" width="130" alt="Escudo do paladino" title="Escudo do paladino"></a>
 
 ## [Objetos](objetos)
 
@@ -61,6 +68,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 - Cada arquivo tem material PBR e textura embutida (2048 × 2048).
 - Medidas em metros, eixo Y para cima, frente virada para +Z, origem no chão e no centro.
 - Os personagens não têm esqueleto nem animação. Para animar, é preciso fazer o rig antes (Blender, por exemplo).
+- As armas vêm separadas dos personagens, que ficam de mãos livres, em pose neutra.
 - Os personagens de esporte já têm esqueleto, rosto e movimentos: veja [COMO_USAR.md](feito_pelo_claude/COMO_USAR.md).
 
 ```js
