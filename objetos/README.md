@@ -1,6 +1,14 @@
 # Objetos
 
-Roupas e objetos realistas do dia a dia. Prontas: 0 de 19.
+Roupas e objetos realistas do dia a dia. Prontas: 1 de 19.
+
+Clique na imagem para ver a peça de todos os lados e no nome para abrir o arquivo.
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="../previas/mochila_de_couro.jpg"><img src="../previas/mini/mochila_de_couro.jpg" width="190" alt="Mochila de couro"></a><br><a href="mochila_de_couro.glb"><b>Mochila de couro</b></a><br><sub>marrom com fivelas<br>50 cm, 40 mil triângulos, 1,9 MB</sub></td>
+</tr>
+</table>
 
 ## Ainda em produção
 
@@ -11,7 +19,6 @@ Roupas e objetos realistas do dia a dia. Prontas: 0 de 19.
 - Tênis branco
 - Boné
 - Óculos escuros
-- Mochila de couro
 - Lanterna
 - Bússola
 - Caderno
