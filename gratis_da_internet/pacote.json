@@ -1,0 +1,404 @@
+{
+ "unidade": "metro",
+ "frente": "+Z",
+ "cima": "+Y",
+ "licenca": "CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+ "creditos": [
+  "\"2rows Tribune\", de iyaroslavm (https://sketchfab.com/3d-models/323842978d164cc991e9890674ac4d44), CC BY 4.0, modificado",
+  "\"2rows Roof Tribune\", de iyaroslavm (https://sketchfab.com/3d-models/5bb9ff97fb9f4e93aaa1f41ba7a47be0), CC BY 4.0, modificado",
+  "\"Umpire Chair\", de Arman.Abgaryan (https://sketchfab.com/3d-models/47bad29b3c7f4da6824ad9f08e1d8603), CC BY 4.0, modificado",
+  "\"W041 Snowy Rock - Free version\", de bimage (https://sketchfab.com/3d-models/w041-snowy-rock-free-version-6d8b1911fe9b4714861966ccac355775), CC BY 4.0, modificado",
+  "\"Traffic cone (Game ready)\", de PT34 (https://sketchfab.com/3d-models/8cdac192abd044988c314eeb6377a3a0), CC BY 4.0, modificado",
+  "\"Champion Cup Trophy\", de monteirohq (https://sketchfab.com/3d-models/b2819a9798354b2fb95c14cacde68db9), CC BY 4.0, modificado",
+  "\"Baseball Cap\", de vanart (https://sketchfab.com/3d-models/1c1d34d73fd94e6b9e8f82b1eb7194a0), CC BY 4.0, modificado",
+  "\"White tennis cap\", de assetfactory (https://sketchfab.com/3d-models/868f6de838154a53a1201dac14f04244), CC BY 4.0, modificado",
+  "\"Longboard\", de Nikita Kravchenko (NicKravchenko) (https://sketchfab.com/3d-models/longboard-901b0f9372e043889671d4c6f6a967ac), CC BY 4.0, modificado",
+  "\"Snowboard used boot\", de xavitrenchs (https://sketchfab.com/3d-models/snowboard-used-boot-a25c0e9d4d8841b08ba0e6abdcb9e91a), CC BY 4.0, modificado",
+  "\"Beanie\", de oluwaphemi (https://sketchfab.com/3d-models/beanie-ff6dc83c818c4e2aa722cb89e6ada577), CC BY 4.0, modificado",
+  "\"Ski Goggles\", de marcinhojazz (https://sketchfab.com/3d-models/ski-goggles-1c44cdebc5d8478bab4b6c92f5d9b6ba), CC BY 4.0, modificado"
+ ],
+ "itens": [
+  {
+   "id": "cone",
+   "titulo": "Cone",
+   "esporte": "futebol",
+   "arquivo": "itens/futebol/cone.glb",
+   "leve": "leve/itens/futebol/cone.glb",
+   "foto": "sprites/itens/futebol/cone.png",
+   "medidas": [
+    0.2,
+    0.295,
+    0.2
+   ],
+   "triangulos": 1664,
+   "triangulos_leve": 1664,
+   "autor": "PT34",
+   "original": "Traffic cone (Game ready)",
+   "endereco": "https://sketchfab.com/3d-models/8cdac192abd044988c314eeb6377a3a0",
+   "licenca": "CC BY 4.0",
+   "mudancas": "escala real (29,5 cm); rugosidade ajustada; texturas em 1K"
+  },
+  {
+   "id": "trofeu_copa",
+   "titulo": "Taça",
+   "esporte": "futebol",
+   "arquivo": "itens/futebol/trofeu_copa.glb",
+   "leve": "leve/itens/futebol/trofeu_copa.glb",
+   "foto": "sprites/itens/futebol/trofeu_copa.png",
+   "medidas": [
+    0.426,
+    0.62,
+    0.319
+   ],
+   "triangulos": 18314,
+   "triangulos_leve": 9132,
+   "autor": "monteirohq",
+   "original": "Champion Cup Trophy",
+   "endereco": "https://sketchfab.com/3d-models/b2819a9798354b2fb95c14cacde68db9",
+   "licenca": "CC BY 4.0",
+   "mudancas": "alças originais trocadas por alças próprias; metais e plaqueta refeitos com texto fictício; parafusos simplificados; escala real (62 cm); letras rasterizadas de fontes livres (SIL OFL 1.1): Oswald"
+  },
+  {
+   "id": "bone",
+   "titulo": "Boné branco",
+   "esporte": "tenis",
+   "arquivo": "itens/tenis/bone.glb",
+   "leve": "leve/itens/tenis/bone.glb",
+   "foto": "sprites/itens/tenis/bone.png",
+   "medidas": [
+    0.177,
+    0.133,
+    0.278
+   ],
+   "triangulos": 11226,
+   "triangulos_leve": 9162,
+   "autor": "vanart",
+   "original": "Baseball Cap",
+   "endereco": "https://sketchfab.com/3d-models/1c1d34d73fd94e6b9e8f82b1eb7194a0",
+   "licenca": "CC BY 4.0",
+   "mudancas": "malha reduzida de 93 mil para 11 mil triângulos; tecido recolorido (copa branca, aba azul-marinho), sem emblema; texturas em 1K; escala real de cabeça; origem no topo da cabeça, frente em +Z"
+  },
+  {
+   "id": "bone_vermelho",
+   "titulo": "Boné vermelho",
+   "esporte": "tenis",
+   "arquivo": "itens/tenis/bone_vermelho.glb",
+   "leve": "leve/itens/tenis/bone_vermelho.glb",
+   "foto": "sprites/itens/tenis/bone_vermelho.png",
+   "medidas": [
+    0.177,
+    0.133,
+    0.278
+   ],
+   "triangulos": 11226,
+   "triangulos_leve": 9162,
+   "autor": "vanart",
+   "original": "Baseball Cap",
+   "endereco": "https://sketchfab.com/3d-models/1c1d34d73fd94e6b9e8f82b1eb7194a0",
+   "licenca": "CC BY 4.0",
+   "mudancas": "igual ao bone.glb, em vermelho com aba preta"
+  },
+  {
+   "id": "viseira",
+   "titulo": "Viseira",
+   "esporte": "tenis",
+   "arquivo": "itens/tenis/viseira.glb",
+   "leve": "leve/itens/tenis/viseira.glb",
+   "foto": "sprites/itens/tenis/viseira.png",
+   "medidas": [
+    0.176,
+    0.077,
+    0.309
+   ],
+   "triangulos": 3712,
+   "triangulos_leve": 3712,
+   "autor": "assetfactory",
+   "original": "White tennis cap",
+   "endereco": "https://sketchfab.com/3d-models/868f6de838154a53a1201dac14f04244",
+   "licenca": "CC BY 4.0",
+   "mudancas": "emblema (borboleta) apagado das texturas de cor, rugosidade e relevo; escala real de cabeça; origem no topo da cabeça, frente em +Z"
+  },
+  {
+   "id": "cone",
+   "titulo": "Cone",
+   "esporte": "skate",
+   "arquivo": "itens/skate/cone.glb",
+   "leve": "leve/itens/skate/cone.glb",
+   "foto": "sprites/itens/skate/cone.png",
+   "medidas": [
+    0.305,
+    0.45,
+    0.305
+   ],
+   "triangulos": 1664,
+   "triangulos_leve": 1664,
+   "autor": "PT34",
+   "original": "Traffic cone (Game ready)",
+   "endereco": "https://sketchfab.com/3d-models/8cdac192abd044988c314eeb6377a3a0",
+   "licenca": "CC BY 4.0",
+   "mudancas": "escala para 0,45 m"
+  },
+  {
+   "id": "longboard",
+   "titulo": "Longboard",
+   "esporte": "skate",
+   "arquivo": "itens/skate/longboard.glb",
+   "leve": "leve/itens/skate/longboard.glb",
+   "foto": "sprites/itens/skate/longboard.png",
+   "medidas": [
+    0.252,
+    0.101,
+    1.028
+   ],
+   "triangulos": 3454,
+   "triangulos_leve": 3454,
+   "autor": "Nikita Kravchenko (NicKravchenko)",
+   "original": "Longboard",
+   "endereco": "https://sketchfab.com/3d-models/longboard-901b0f9372e043889671d4c6f6a967ac",
+   "licenca": "CC BY 4.0",
+   "mudancas": "escala em metros, letras da lixa apagadas, rodas em nós separados"
+  },
+  {
+   "id": "bota_snow",
+   "titulo": "Bota verde",
+   "esporte": "snow",
+   "arquivo": "itens/snow/bota_snow.glb",
+   "leve": "leve/itens/snow/bota_snow.glb",
+   "foto": "sprites/itens/snow/bota_snow.png",
+   "medidas": [
+    0.303,
+    0.323,
+    0.31
+   ],
+   "triangulos": 13998,
+   "triangulos_leve": 12056,
+   "autor": "xavitrenchs",
+   "original": "Snowboard used boot",
+   "endereco": "https://sketchfab.com/3d-models/snowboard-used-boot-a25c0e9d4d8841b08ba0e6abdcb9e91a",
+   "licenca": "CC BY 4.0",
+   "mudancas": "todos os logotipos e letras removidos, 211 mil para 7 mil triângulos por bota, cor e normal refeitas em 2K, par espelhado, furo da sola fechado"
+  },
+  {
+   "id": "bota_snow_preta",
+   "titulo": "Bota preta",
+   "esporte": "snow",
+   "arquivo": "itens/snow/bota_snow_preta.glb",
+   "leve": "leve/itens/snow/bota_snow_preta.glb",
+   "foto": "sprites/itens/snow/bota_snow_preta.png",
+   "medidas": [
+    0.303,
+    0.323,
+    0.31
+   ],
+   "triangulos": 13998,
+   "triangulos_leve": 12056,
+   "autor": "xavitrenchs",
+   "original": "Snowboard used boot",
+   "endereco": "https://sketchfab.com/3d-models/snowboard-used-boot-a25c0e9d4d8841b08ba0e6abdcb9e91a",
+   "licenca": "CC BY 4.0",
+   "mudancas": "igual a bota_snow, em versão preta"
+  },
+  {
+   "id": "gorro",
+   "titulo": "Gorro",
+   "esporte": "snow",
+   "arquivo": "itens/snow/gorro.glb",
+   "leve": "leve/itens/snow/gorro.glb",
+   "foto": "sprites/itens/snow/gorro.png",
+   "medidas": [
+    0.189,
+    0.189,
+    0.222
+   ],
+   "triangulos": 7342,
+   "triangulos_leve": 7342,
+   "autor": "oluwaphemi",
+   "original": "Beanie",
+   "endereco": "https://sketchfab.com/3d-models/beanie-ff6dc83c818c4e2aa722cb89e6ada577",
+   "licenca": "CC BY 4.0",
+   "mudancas": "reduzido, texturas refeitas, novas cores, etiqueta própria"
+  },
+  {
+   "id": "oculos_1",
+   "titulo": "Óculos azul e branco",
+   "esporte": "snow",
+   "arquivo": "itens/snow/oculos_1.glb",
+   "leve": "leve/itens/snow/oculos_1.glb",
+   "foto": "sprites/itens/snow/oculos_1.png",
+   "medidas": [
+    0.182,
+    0.098,
+    0.247
+   ],
+   "triangulos": 5104,
+   "triangulos_leve": 5104,
+   "autor": "marcinhojazz",
+   "original": "Ski Goggles",
+   "endereco": "https://sketchfab.com/3d-models/ski-goggles-1c44cdebc5d8478bab4b6c92f5d9b6ba",
+   "licenca": "CC BY 4.0",
+   "mudancas": "um dos 5 óculos do original, separado, reduzido para 5 mil triângulos, repintado (branco e azul), emblema removido, elástico novo"
+  },
+  {
+   "id": "oculos_2",
+   "titulo": "Óculos vermelho fogo",
+   "esporte": "snow",
+   "arquivo": "itens/snow/oculos_2.glb",
+   "leve": "leve/itens/snow/oculos_2.glb",
+   "foto": "sprites/itens/snow/oculos_2.png",
+   "medidas": [
+    0.186,
+    0.098,
+    0.243
+   ],
+   "triangulos": 5104,
+   "triangulos_leve": 5104,
+   "autor": "marcinhojazz",
+   "original": "Ski Goggles",
+   "endereco": "https://sketchfab.com/3d-models/ski-goggles-1c44cdebc5d8478bab4b6c92f5d9b6ba",
+   "licenca": "CC BY 4.0",
+   "mudancas": "um dos 5 óculos do original, separado, reduzido para 5 mil triângulos, repintado (preto e fogo), emblema removido, elástico novo"
+  },
+  {
+   "id": "oculos_3",
+   "titulo": "Óculos roxo e branco",
+   "esporte": "snow",
+   "arquivo": "itens/snow/oculos_3.glb",
+   "leve": "leve/itens/snow/oculos_3.glb",
+   "foto": "sprites/itens/snow/oculos_3.png",
+   "medidas": [
+    0.179,
+    0.08,
+    0.222
+   ],
+   "triangulos": 5104,
+   "triangulos_leve": 5104,
+   "autor": "marcinhojazz",
+   "original": "Ski Goggles",
+   "endereco": "https://sketchfab.com/3d-models/ski-goggles-1c44cdebc5d8478bab4b6c92f5d9b6ba",
+   "licenca": "CC BY 4.0",
+   "mudancas": "um dos 5 óculos do original, separado, reduzido para 5 mil triângulos, repintado (branco e roxo), emblema removido, elástico novo"
+  },
+  {
+   "id": "oculos_4",
+   "titulo": "Óculos verde e violeta",
+   "esporte": "snow",
+   "arquivo": "itens/snow/oculos_4.glb",
+   "leve": "leve/itens/snow/oculos_4.glb",
+   "foto": "sprites/itens/snow/oculos_4.png",
+   "medidas": [
+    0.187,
+    0.089,
+    0.241
+   ],
+   "triangulos": 5104,
+   "triangulos_leve": 5104,
+   "autor": "marcinhojazz",
+   "original": "Ski Goggles",
+   "endereco": "https://sketchfab.com/3d-models/ski-goggles-1c44cdebc5d8478bab4b6c92f5d9b6ba",
+   "licenca": "CC BY 4.0",
+   "mudancas": "um dos 5 óculos do original, separado, reduzido para 5 mil triângulos, repintado (verde e violeta), emblema removido, elástico novo"
+  },
+  {
+   "id": "oculos_5",
+   "titulo": "Óculos âmbar",
+   "esporte": "snow",
+   "arquivo": "itens/snow/oculos_5.glb",
+   "leve": "leve/itens/snow/oculos_5.glb",
+   "foto": "sprites/itens/snow/oculos_5.png",
+   "medidas": [
+    0.182,
+    0.089,
+    0.243
+   ],
+   "triangulos": 5104,
+   "triangulos_leve": 5104,
+   "autor": "marcinhojazz",
+   "original": "Ski Goggles",
+   "endereco": "https://sketchfab.com/3d-models/ski-goggles-1c44cdebc5d8478bab4b6c92f5d9b6ba",
+   "licenca": "CC BY 4.0",
+   "mudancas": "um dos 5 óculos do original, separado, reduzido para 5 mil triângulos, repintado (preto e âmbar), emblema removido, elástico novo"
+  }
+ ],
+ "cenarios": [
+  {
+   "id": "arquibancada",
+   "titulo": "Arquibancada",
+   "esporte": "futebol",
+   "arquivo": "cenarios/futebol/arquibancada.glb",
+   "leve": "leve/cenarios/futebol/arquibancada.glb",
+   "foto": "sprites/cenarios/futebol/arquibancada.png",
+   "medidas": [
+    2.5,
+    0.949,
+    1.131
+   ],
+   "triangulos": 14586,
+   "triangulos_leve": 10057,
+   "autor": "iyaroslavm",
+   "original": "2rows Tribune",
+   "endereco": "https://sketchfab.com/3d-models/323842978d164cc991e9890674ac4d44",
+   "licenca": "CC BY 4.0",
+   "mudancas": "malha reduzida de 193 mil para 15 mil triângulos; materiais refeitos; faces viradas corrigidas; escala real; oclusão nos vértices dos assentos; textura de superfície baseada em Poly Haven (CC0): metal_plate (https://polyhaven.com/a/metal_plate)"
+  },
+  {
+   "id": "banco_reservas",
+   "titulo": "Banco de reservas",
+   "esporte": "futebol",
+   "arquivo": "cenarios/futebol/banco_reservas.glb",
+   "leve": "leve/cenarios/futebol/banco_reservas.glb",
+   "foto": "sprites/cenarios/futebol/banco_reservas.png",
+   "medidas": [
+    2.561,
+    2.355,
+    1.787
+   ],
+   "triangulos": 18294,
+   "triangulos_leve": 11346,
+   "autor": "iyaroslavm",
+   "original": "2rows Roof Tribune",
+   "endereco": "https://sketchfab.com/3d-models/5bb9ff97fb9f4e93aaa1f41ba7a47be0",
+   "licenca": "CC BY 4.0",
+   "mudancas": "malha reduzida de 193 mil para 18 mil triângulos; materiais refeitos em azul e branco; painéis transparentes próprios; faces viradas corrigidas; escala real; textura de superfície baseada em Poly Haven (CC0): metal_plate (https://polyhaven.com/a/metal_plate)"
+  },
+  {
+   "id": "cadeira_juiz",
+   "titulo": "Cadeira do juiz",
+   "esporte": "tenis",
+   "arquivo": "cenarios/tenis/cadeira_juiz.glb",
+   "leve": "leve/cenarios/tenis/cadeira_juiz.glb",
+   "foto": "sprites/cenarios/tenis/cadeira_juiz.png",
+   "medidas": [
+    1.171,
+    3.006,
+    1.176
+   ],
+   "triangulos": 23800,
+   "triangulos_leve": 12793,
+   "autor": "Arman.Abgaryan",
+   "original": "Umpire Chair",
+   "endereco": "https://sketchfab.com/3d-models/47bad29b3c7f4da6824ad9f08e1d8603",
+   "licenca": "CC BY 4.0",
+   "mudancas": "malha reduzida de 45 mil para 24 mil triângulos; todos os textos, marcas e patrocinadores apagados das texturas; texturas em 1K; faces viradas corrigidas; escala real, base no chão e frente em +Z"
+  },
+  {
+   "id": "pedra_neve",
+   "titulo": "Pedra com neve",
+   "esporte": "snow",
+   "arquivo": "cenarios/snow/pedra_neve.glb",
+   "leve": "leve/cenarios/snow/pedra_neve.glb",
+   "foto": "sprites/cenarios/snow/pedra_neve.png",
+   "medidas": [
+    1.881,
+    0.894,
+    2.034
+   ],
+   "triangulos": 7000,
+   "triangulos_leve": 7000,
+   "autor": "bimage",
+   "original": "W041 Snowy Rock - Free version",
+   "endereco": "https://sketchfab.com/3d-models/w041-snowy-rock-free-version-6d8b1911fe9b4714861966ccac355775",
+   "licenca": "CC BY 4.0",
+   "mudancas": "escala 0,42, 17 mil para 7 mil triângulos, texturas refeitas, pichação da parte de trás removida; detalhe da Poly Haven (CC0): rock_boulder_dry"
+  }
+ ]
+}
