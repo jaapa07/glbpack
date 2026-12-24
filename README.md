@@ -9,7 +9,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 0 de 2 |
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 1 de 6 |
-| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 4 de 21 |
+| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 8 de 21 |
 | [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 1 de 19 |
 | [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 271 arquivos |
 | [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites | 95 de 95 |
@@ -41,10 +41,14 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 ## [Armas e acessórios](armas)
 
+<a href="armas"><img src="previas/mini/cajado_do_dragao.jpg" width="130" alt="Cajado do dragão" title="Cajado do dragão"></a>
 <a href="armas"><img src="previas/mini/espada_de_lava.jpg" width="130" alt="Espada de lava" title="Espada de lava"></a>
 <a href="armas"><img src="previas/mini/espada_do_raio.jpg" width="130" alt="Espada do raio" title="Espada do raio"></a>
 <a href="armas"><img src="previas/mini/machado_de_gelo.jpg" width="130" alt="Machado de gelo" title="Machado de gelo"></a>
 <a href="armas"><img src="previas/mini/escudo_do_paladino.jpg" width="130" alt="Escudo do paladino" title="Escudo do paladino"></a>
+<a href="armas"><img src="previas/mini/machado_esmeralda.jpg" width="130" alt="Machado esmeralda" title="Machado esmeralda"></a>
+<a href="armas"><img src="previas/mini/martelo_vulcanico.jpg" width="130" alt="Martelo vulcânico" title="Martelo vulcânico"></a>
+<a href="armas"><img src="previas/mini/espada_flamejante.jpg" width="130" alt="Espada flamejante" title="Espada flamejante"></a>
 
 ## [Objetos](objetos)
 

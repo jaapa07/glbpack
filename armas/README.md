@@ -1,21 +1,26 @@
 # Armas e acessórios
 
-Armas, amuletos e braçais dos personagens de anime. Prontas: 4 de 21.
+Armas, amuletos e braçais dos personagens de anime. Prontas: 8 de 21.
 
 Clique na imagem para ver a peça de todos os lados e no nome para abrir o arquivo.
 
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="../previas/cajado_do_dragao.jpg"><img src="../previas/mini/cajado_do_dragao.jpg" width="190" alt="Cajado do dragão"></a><br><a href="cajado_do_dragao.glb"><b>Cajado do dragão</b></a><br><sub>cabeça de dragão dourada<br>1,20 m, 40 mil triângulos, 1,7 MB</sub></td>
 <td align="center" valign="top" width="25%"><a href="../previas/espada_de_lava.jpg"><img src="../previas/mini/espada_de_lava.jpg" width="190" alt="Espada de lava"></a><br><a href="espada_de_lava.glb"><b>Espada de lava</b></a><br><sub>a do chibi bárbaro<br>1,00 m, 40 mil triângulos, 1,8 MB</sub></td>
 <td align="center" valign="top" width="25%"><a href="../previas/espada_do_raio.jpg"><img src="../previas/mini/espada_do_raio.jpg" width="190" alt="Espada do raio"></a><br><a href="espada_do_raio.glb"><b>Espada do raio</b></a><br><sub>a do chibi cavaleiro do raio<br>1,05 m, 40 mil triângulos, 1,7 MB</sub></td>
 <td align="center" valign="top" width="25%"><a href="../previas/machado_de_gelo.jpg"><img src="../previas/mini/machado_de_gelo.jpg" width="190" alt="Machado de gelo"></a><br><a href="machado_de_gelo.glb"><b>Machado de gelo</b></a><br><sub>o do chibi cavaleiro do gelo<br>1,05 m, 40 mil triângulos, 1,9 MB</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="../previas/escudo_do_paladino.jpg"><img src="../previas/mini/escudo_do_paladino.jpg" width="190" alt="Escudo do paladino"></a><br><a href="escudo_do_paladino.glb"><b>Escudo do paladino</b></a><br><sub>prata e ouro com cristal de luz<br>80 cm, 45 mil triângulos, 2,1 MB</sub></td>
+<td align="center" valign="top" width="25%"><a href="../previas/machado_esmeralda.jpg"><img src="../previas/mini/machado_esmeralda.jpg" width="190" alt="Machado esmeralda"></a><br><a href="machado_esmeralda.glb"><b>Machado esmeralda</b></a><br><sub>o do chibi serpente<br>95 cm, 40 mil triângulos, 2,0 MB</sub></td>
+<td align="center" valign="top" width="25%"><a href="../previas/martelo_vulcanico.jpg"><img src="../previas/mini/martelo_vulcanico.jpg" width="190" alt="Martelo vulcânico"></a><br><a href="martelo_vulcanico.glb"><b>Martelo vulcânico</b></a><br><sub>o do chibi vulcão<br>1,15 m, 40 mil triângulos, 1,5 MB</sub></td>
+<td align="center" valign="top" width="25%"><a href="../previas/espada_flamejante.jpg"><img src="../previas/mini/espada_flamejante.jpg" width="190" alt="Espada flamejante"></a><br><a href="espada_flamejante.glb"><b>Espada flamejante</b></a><br><sub>guarda de dragão dourado e lâmina em brasa<br>1,25 m, 40 mil triângulos, 1,8 MB</sub></td>
 </tr>
 </table>
 
 ## Ainda em produção
 
-- Cajado do dragão
 - Adagas sombrias
 - Manoplas da fera
 - Punho de fogo
@@ -23,11 +28,8 @@ Clique na imagem para ver a peça de todos os lados e no nome para abrir o arqui
 - Martelo de luz
 - Lâminas esmeralda
 - Lâmina de aço
-- Machado esmeralda
-- Martelo vulcânico
 - Amuleto do dragão
 - Braçal dourado
-- Espada flamejante
 - Mão robótica
 - Braçal do raio
 - Soqueira sombria
