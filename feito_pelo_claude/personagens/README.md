@@ -1,6 +1,6 @@
 # Personagens
 
-18 pessoas realistas, com texturas de 2048 px. Cada arquivo já traz os movimentos do esporte e 7 expressões de rosto. As pessoas e os times são inventados.
+18 pessoas realistas, com texturas de 2048 px. Cada arquivo já traz os movimentos do esporte e 7 expressões de rosto. O cabelo abaixa para receber boné, gorro ou capacete. As pessoas e os times são inventados.
 
 Foram montados sobre modelos grátis da Microsoft (biblioteca Rocketbox, licença MIT). O Claude pintou os uniformes, juntou as partes, refez o esqueleto e montou os movimentos.
 
@@ -48,20 +48,20 @@ Toque na imagem para abrir o arquivo.
 
 | Personagem | Altura | Movimentos | Arquivo | Versão leve |
 | --- | --- | --- | --- | --- |
-| [Camisa 10](futebol/fut_camisa10.glb) | 1,83 m | 38 | 8,6 MB | [3,0 MB](../leve/personagens/futebol/fut_camisa10.glb) |
+| [Camisa 10](futebol/fut_camisa10.glb) | 1,83 m | 38 | 8,6 MB | [3,1 MB](../leve/personagens/futebol/fut_camisa10.glb) |
 | [Zagueiro](futebol/fut_zagueiro.glb) | 1,80 m | 38 | 7,1 MB | [2,6 MB](../leve/personagens/futebol/fut_zagueiro.glb) |
 | [Volante](futebol/fut_volante.glb) | 1,81 m | 38 | 7,5 MB | [2,6 MB](../leve/personagens/futebol/fut_volante.glb) |
 | [Goleiro](futebol/fut_goleiro.glb) | 1,80 m | 47 | 7,5 MB | [2,8 MB](../leve/personagens/futebol/fut_goleiro.glb) |
-| [Atacante](futebol/fut_atacante.glb) | 1,74 m | 38 | 8,7 MB | [3,1 MB](../leve/personagens/futebol/fut_atacante.glb) |
+| [Atacante](futebol/fut_atacante.glb) | 1,74 m | 38 | 8,7 MB | [3,2 MB](../leve/personagens/futebol/fut_atacante.glb) |
 | [Tenista de regata](tenis/ten_regata.glb) | 1,81 m | 27 | 6,4 MB | [2,0 MB](../leve/personagens/tenis/ten_regata.glb) |
 | [Tenista de polo](tenis/ten_polo.glb) | 1,82 m | 27 | 7,7 MB | [2,4 MB](../leve/personagens/tenis/ten_polo.glb) |
 | [Tenista do coque](tenis/ten_saque.glb) | 1,75 m | 27 | 7,8 MB | [2,7 MB](../leve/personagens/tenis/ten_saque.glb) |
 | [Tenista da viseira](tenis/ten_voleio.glb) | 1,73 m | 27 | 7,8 MB | [2,9 MB](../leve/personagens/tenis/ten_voleio.glb) |
-| [Skatista black power](skate/ska_afro.glb) | 1,87 m | 19 | 8,6 MB | [2,4 MB](../leve/personagens/skate/ska_afro.glb) |
+| [Skatista black power](skate/ska_afro.glb) | 1,87 m | 19 | 8,7 MB | [2,5 MB](../leve/personagens/skate/ska_afro.glb) |
 | [Skatista de moletom](skate/ska_franja.glb) | 1,73 m | 19 | 7,8 MB | [2,3 MB](../leve/personagens/skate/ska_franja.glb) |
 | [Skatista de boné](skate/ska_bone.glb) | 1,81 m | 19 | 6,5 MB | [1,8 MB](../leve/personagens/skate/ska_bone.glb) |
 | [Skatista de rabo de cavalo](skate/ska_rabo.glb) | 1,82 m | 19 | 6,6 MB | [1,9 MB](../leve/personagens/skate/ska_rabo.glb) |
-| [Skatista loiro](skate/ska_loiro.glb) | 1,81 m | 19 | 5,5 MB | [1,6 MB](../leve/personagens/skate/ska_loiro.glb) |
+| [Skatista loiro](skate/ska_loiro.glb) | 1,81 m | 19 | 5,5 MB | [1,7 MB](../leve/personagens/skate/ska_loiro.glb) |
 | [Snowboarder laranja](snow/nev_laranja.glb) | 1,83 m | 29 | 9,8 MB | [3,7 MB](../leve/personagens/snow/nev_laranja.glb) |
 | [Snowboarder violeta](snow/nev_violeta.glb) | 1,74 m | 29 | 10,0 MB | [3,8 MB](../leve/personagens/snow/nev_violeta.glb) |
 | [Snowboarder de gorro](snow/nev_oliva.glb) | 1,82 m | 29 | 8,5 MB | [3,2 MB](../leve/personagens/snow/nev_oliva.glb) |

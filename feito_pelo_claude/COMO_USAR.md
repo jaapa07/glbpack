@@ -5,6 +5,7 @@ Os GLB são glTF 2.0 comuns, sem compressão especial. Foram abertos e conferido
 - [three.js](#usar-no-threejs)
 - [Godot 4](#usar-no-godot-4)
 - [Medidas e encaixes](#medidas-e-encaixes)
+- [Boné, viseira, gorro e capacete](#boné-viseira-gorro-e-capacete)
 - [Dados de cada movimento](#dados-de-cada-movimento)
 - [Movimentos](#movimentos)
 - [Rosto](#rosto)
@@ -90,9 +91,32 @@ Cada atleta tem cinco pontos de encaixe no esqueleto:
 | `socket_board` | skate ou prancha; acompanha as manobras, solta na queda e vai para a mão quando ele anda a pé |
 | `socket_ball` | bola; faz a trajetória do chute, do golpe ou da defesa. No movimento de levantar a taça, prenda a taça aqui |
 
-Todos os atletas usam os mesmos ossos, com nomes do Unreal. Por isso um movimento de um atleta toca em qualquer outro: o jogador de futebol pode sacar ou andar de skate. Entre atletas de alturas diferentes, o pé pode ficar 1 a 2 cm fora do chão.
+Todos os atletas usam os mesmos ossos, com nomes do Unreal. Por isso um movimento de um atleta toca em qualquer outro: o jogador de futebol pode sacar ou andar de skate. Entre atletas de alturas diferentes, o pé pode ficar 1 a 2 cm fora do chão. Num movimento emprestado, a expressão do rosto pode não vir junto; o three.js mostra um aviso no console, sem efeito no jogo.
 
 A pasta `animacoes/` tem os mesmos movimentos sem ninguém, só com os ossos: um arquivo por esporte. Serve para usar em outro personagem com esqueleto do Unreal ou para carregar os movimentos uma vez só.
+
+### Boné, viseira, gorro e capacete
+
+Prenda a peça em `socket_head`: ela já vem no lugar e no tamanho certos. Ligue também a forma `hat`, que abaixa o cabelo por baixo dela. Como os movimentos comandam o rosto, aplique o valor depois de cada quadro:
+
+```js
+// three.js
+const bone = await loader.loadAsync('gratis_da_internet/itens/tenis/bone.glb');
+atleta.scene.getObjectByName('socket_head').add(bone.scene);
+// a cada quadro, depois de mixer.update(dt):
+atleta.scene.traverse(m => { if (m.morphTargetDictionary) m.morphTargetInfluences[m.morphTargetDictionary.hat] = 1; });
+```
+
+```gdscript
+# Godot
+prender(atleta, "socket_head", load("res://gratis_da_internet/itens/tenis/bone.glb").instantiate())
+for m: MeshInstance3D in atleta.find_children("*", "MeshInstance3D"):
+	if m.find_blend_shape_by_name("hat") >= 0:
+		m.set("blend_shapes/hat", 1.0)
+		anim.mixer_applied.connect(func(): m.set("blend_shapes/hat", 1.0))
+```
+
+`ska_bone`, `ten_voleio`, `nev_oliva` e `nev_corrida` já usam boné, viseira, gorro e capacete no próprio modelo.
 
 ### Dados de cada movimento
 

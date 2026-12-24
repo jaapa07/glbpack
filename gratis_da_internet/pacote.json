@@ -66,9 +66,9 @@
    "leve": "leve/itens/tenis/bone.glb",
    "foto": "sprites/itens/tenis/bone.png",
    "medidas": [
-    0.177,
-    0.133,
-    0.278
+    0.187,
+    0.135,
+    0.29
    ],
    "triangulos": 11226,
    "triangulos_leve": 9162,
@@ -76,7 +76,7 @@
    "original": "Baseball Cap",
    "endereco": "https://sketchfab.com/3d-models/1c1d34d73fd94e6b9e8f82b1eb7194a0",
    "licenca": "CC BY 4.0",
-   "mudancas": "malha reduzida de 93 mil para 11 mil triângulos; tecido recolorido (copa branca, aba azul-marinho), sem emblema; texturas em 1K; escala real de cabeça; origem no topo da cabeça, frente em +Z"
+   "mudancas": "malha reduzida de 93 mil para 11 mil triângulos; tecido recolorido (copa branca, aba azul-marinho), sem emblema; texturas em 1K; tamanho ajustado às cabeças do pacote; origem no ponto de encaixe da cabeça, frente em +Z"
   },
   {
    "id": "bone_vermelho",
@@ -86,9 +86,9 @@
    "leve": "leve/itens/tenis/bone_vermelho.glb",
    "foto": "sprites/itens/tenis/bone_vermelho.png",
    "medidas": [
-    0.177,
-    0.133,
-    0.278
+    0.187,
+    0.135,
+    0.29
    ],
    "triangulos": 11226,
    "triangulos_leve": 9162,
@@ -106,9 +106,9 @@
    "leve": "leve/itens/tenis/viseira.glb",
    "foto": "sprites/itens/tenis/viseira.png",
    "medidas": [
-    0.176,
-    0.077,
-    0.309
+    0.185,
+    0.075,
+    0.321
    ],
    "triangulos": 3712,
    "triangulos_leve": 3712,
@@ -116,7 +116,7 @@
    "original": "White tennis cap",
    "endereco": "https://sketchfab.com/3d-models/868f6de838154a53a1201dac14f04244",
    "licenca": "CC BY 4.0",
-   "mudancas": "emblema (borboleta) apagado das texturas de cor, rugosidade e relevo; escala real de cabeça; origem no topo da cabeça, frente em +Z"
+   "mudancas": "emblema (borboleta) apagado das texturas de cor, rugosidade e relevo; tamanho ajustado às cabeças do pacote; origem no ponto de encaixe da cabeça, frente em +Z"
   },
   {
    "id": "cone",
@@ -206,9 +206,9 @@
    "leve": "leve/itens/snow/gorro.glb",
    "foto": "sprites/itens/snow/gorro.png",
    "medidas": [
-    0.189,
-    0.189,
-    0.222
+    0.204,
+    0.184,
+    0.241
    ],
    "triangulos": 7342,
    "triangulos_leve": 7342,
@@ -216,7 +216,7 @@
    "original": "Beanie",
    "endereco": "https://sketchfab.com/3d-models/beanie-ff6dc83c818c4e2aa722cb89e6ada577",
    "licenca": "CC BY 4.0",
-   "mudancas": "reduzido, texturas refeitas, novas cores, etiqueta própria"
+   "mudancas": "reduzido, texturas refeitas, novas cores, etiqueta própria, tamanho ajustado às cabeças do pacote"
   },
   {
    "id": "oculos_1",

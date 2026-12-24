@@ -42,7 +42,7 @@ Toque na imagem para abrir o arquivo.
 
 ## Como usar
 
-[COMO_USAR.md](COMO_USAR.md) traz código pronto para three.js e Godot 4, os pontos de encaixe de raquete, bola e prancha, as expressões do rosto e os dados de cada movimento. O [pacote.json](pacote.json) lista tudo para o jogo ler.
+[COMO_USAR.md](COMO_USAR.md) traz código pronto para three.js e Godot 4, os pontos de encaixe de raquete, bola, prancha e boné, as expressões do rosto e os dados de cada movimento. O [pacote.json](pacote.json) lista tudo para o jogo ler.
 
 ## Direitos
 
