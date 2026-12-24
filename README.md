@@ -10,6 +10,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 1 de 6 |
 | [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 0 de 21 |
 | [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 0 de 19 |
+| [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 271 arquivos |
 
 ## [Personagens anime](personagens_anime)
 
