@@ -15,6 +15,10 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 <a href="personagens_anime"><img src="previas/mini/guerreiro_solar.jpg" width="130" alt="Guerreiro solar" title="Guerreiro solar"></a>
 
+## Direitos
+
+**© 2026 Rodrigo. Todos os direitos reservados.** Vale para todas as peças, inclusive as que forem adicionadas depois. Para usar, copiar, modificar ou vender qualquer uma, é preciso ter autorização do autor. Veja o arquivo [LICENSE](LICENSE).
+
 ## Como usar
 
 - Cada arquivo tem material PBR e textura embutida (2048 × 2048).

@@ -26,4 +26,6 @@ Armas, amuletos e braçais dos personagens de anime. Prontas: 0 de 21.
 - Soqueira sombria
 - Bracelete sombrio
 
-[Voltar ao início](../README.md)
+---
+
+© 2026 Rodrigo. Todos os direitos reservados. [Voltar ao início](../README.md)

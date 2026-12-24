@@ -7,4 +7,6 @@ Pessoas em estilo realista. Prontas: 0 de 2.
 - Mulher
 - Homem
 
-[Voltar ao início](../README.md)
+---
+
+© 2026 Rodrigo. Todos os direitos reservados. [Voltar ao início](../README.md)

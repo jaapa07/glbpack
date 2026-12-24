@@ -20,4 +20,6 @@ Clique na imagem para ver a peça de todos os lados e no nome para abrir o arqui
 - Arqueira do gelo
 - Arqueira da lua
 
-[Voltar ao início](../README.md)
+---
+
+© 2026 Rodrigo. Todos os direitos reservados. [Voltar ao início](../README.md)

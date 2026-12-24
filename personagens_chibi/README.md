@@ -16,4 +16,6 @@ Versões em miniatura, de cabeça grande. Prontas: 0 de 11.
 - Chibi serpente
 - Chibi vulcão
 
-[Voltar ao início](../README.md)
+---
+
+© 2026 Rodrigo. Todos os direitos reservados. [Voltar ao início](../README.md)

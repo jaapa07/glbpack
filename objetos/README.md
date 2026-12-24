@@ -24,4 +24,6 @@ Roupas e objetos realistas do dia a dia. Prontas: 0 de 19.
 - Carteira
 - Relógio militar
 
-[Voltar ao início](../README.md)
+---
+
+© 2026 Rodrigo. Todos os direitos reservados. [Voltar ao início](../README.md)

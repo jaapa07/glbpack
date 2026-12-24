@@ -11,4 +11,6 @@ Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e
 - Caixa de madeira
 - Caixote aberto
 
-[Voltar ao início](../README.md)
+---
+
+© 2026 Rodrigo. Todos os direitos reservados. [Voltar ao início](../README.md)
