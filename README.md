@@ -9,8 +9,8 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 0 de 2 |
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 4 de 6 |
-| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 15 de 21 |
-| [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 6 de 19 |
+| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 16 de 21 |
+| [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 7 de 19 |
 | [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 271 arquivos |
 | [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites | 95 de 95 |
 | [`gratis_da_internet`](gratis_da_internet) | Itens e cenários de esporte de outros autores, com uso grátis | 19 de 19 |
@@ -54,6 +54,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 <a href="armas"><img src="previas/mini/punho_de_fogo.jpg" width="130" alt="Punho de fogo" title="Punho de fogo"></a>
 <a href="armas"><img src="previas/mini/escudo_do_paladino.jpg" width="130" alt="Escudo do paladino" title="Escudo do paladino"></a>
 <a href="armas"><img src="previas/mini/martelo_de_luz.jpg" width="130" alt="Martelo de luz" title="Martelo de luz"></a>
+<a href="armas"><img src="previas/mini/lamina_esmeralda.jpg" width="130" alt="Lâminas esmeralda" title="Lâminas esmeralda"></a>
 <a href="armas"><img src="previas/mini/machado_esmeralda.jpg" width="130" alt="Machado esmeralda" title="Machado esmeralda"></a>
 <a href="armas"><img src="previas/mini/martelo_vulcanico.jpg" width="130" alt="Martelo vulcânico" title="Martelo vulcânico"></a>
 <a href="armas"><img src="previas/mini/espada_flamejante.jpg" width="130" alt="Espada flamejante" title="Espada flamejante"></a>
@@ -69,6 +70,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 <a href="objetos"><img src="previas/mini/mochila_de_couro.jpg" width="130" alt="Mochila de couro" title="Mochila de couro"></a>
 <a href="objetos"><img src="previas/mini/mapa.jpg" width="130" alt="Mapa" title="Mapa"></a>
 <a href="objetos"><img src="previas/mini/chaves.jpg" width="130" alt="Chaves" title="Chaves"></a>
+<a href="objetos"><img src="previas/mini/camera_fotografica.jpg" width="130" alt="Câmera fotográfica" title="Câmera fotográfica"></a>
 <a href="objetos"><img src="previas/mini/canivete.jpg" width="130" alt="Canivete" title="Canivete"></a>
 
 ## [Warrior](warrior)
@@ -98,7 +100,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 - Medidas em metros, eixo Y para cima, frente virada para +Z, origem no chão e no centro.
 - Os personagens não têm esqueleto nem animação. Para animar, é preciso fazer o rig antes (Blender, por exemplo).
 - As armas vêm separadas dos personagens, que ficam de mãos livres, em pose neutra.
-- Peças em par (adagas sombrias, tênis de couro, tênis branco) têm dois nós, `_1` e `_2`, que podem ser usados separados.
+- Peças em par (adagas sombrias, lâminas esmeralda, tênis de couro, tênis branco) têm dois nós, `_1` e `_2`, que podem ser usados separados.
 - Os personagens de esporte já têm esqueleto, rosto e movimentos: veja [COMO_USAR.md](feito_pelo_claude/COMO_USAR.md).
 
 ```js

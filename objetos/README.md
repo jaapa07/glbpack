@@ -1,6 +1,6 @@
 # Objetos
 
-Roupas e objetos realistas do dia a dia. Prontas: 6 de 19.
+Roupas e objetos realistas do dia a dia. Prontas: 7 de 19.
 
 Clique na imagem para ver a peça de todos os lados e no nome para abrir o arquivo.
 
@@ -13,6 +13,7 @@ Clique na imagem para ver a peça de todos os lados e no nome para abrir o arqui
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="../previas/chaves.jpg"><img src="../previas/mini/chaves.jpg" width="190" alt="Chaves"></a><br><a href="chaves.glb"><b>Chaves</b></a><br><sub>duas chaves com chaveiro de couro<br>10 cm, 35 mil triângulos, 1,6 MB</sub></td>
+<td align="center" valign="top" width="25%"><a href="../previas/camera_fotografica.jpg"><img src="../previas/mini/camera_fotografica.jpg" width="190" alt="Câmera fotográfica"></a><br><a href="camera_fotografica.glb"><b>Câmera fotográfica</b></a><br><sub>compacta preta com dials<br>15 cm, 40 mil triângulos, 1,7 MB</sub></td>
 <td align="center" valign="top" width="25%"><a href="../previas/canivete.jpg"><img src="../previas/mini/canivete.jpg" width="190" alt="Canivete"></a><br><a href="canivete.glb"><b>Canivete</b></a><br><sub>cabo de metal cinza<br>11 cm, 40 mil triângulos, 1,7 MB</sub></td>
 </tr>
 </table>
@@ -29,7 +30,6 @@ Clique na imagem para ver a peça de todos os lados e no nome para abrir o arqui
 - Caderno
 - Celular
 - Cantil
-- Câmera fotográfica
 - Carteira
 - Relógio militar
 
