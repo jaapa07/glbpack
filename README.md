@@ -4,7 +4,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 | Pasta | O que tem | Prontas |
 | --- | --- | --- |
-| [`personagens_anime`](personagens_anime) | Lutadores adultos em estilo anime de batalha | 4 de 8 |
+| [`personagens_anime`](personagens_anime) | Lutadores adultos em estilo anime de batalha | 5 de 8 |
 | [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande | 5 de 11 |
 | [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 2 de 2 |
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
@@ -20,6 +20,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 <a href="personagens_anime"><img src="previas/mini/guerreiro_dourado.jpg" width="130" alt="Guerreiro dourado" title="Guerreiro dourado"></a>
 <a href="personagens_anime"><img src="previas/mini/guerreiro_flamejante.jpg" width="130" alt="Guerreiro flamejante" title="Guerreiro flamejante"></a>
 <a href="personagens_anime"><img src="previas/mini/guerreiro_do_raio.jpg" width="130" alt="Guerreiro do raio" title="Guerreiro do raio"></a>
+<a href="personagens_anime"><img src="previas/mini/guerreiro_sombrio.jpg" width="130" alt="Guerreiro sombrio" title="Guerreiro sombrio"></a>
 <a href="personagens_anime"><img src="previas/mini/guerreiro_solar.jpg" width="130" alt="Guerreiro solar" title="Guerreiro solar"></a>
 
 ## [Personagens chibi](personagens_chibi)
