@@ -5,12 +5,12 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | Pasta | O que tem | Prontas |
 | --- | --- | --- |
 | [`personagens_anime`](personagens_anime) | Lutadores adultos em estilo anime de batalha | 4 de 8 |
-| [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande | 4 de 11 |
-| [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 0 de 2 |
+| [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande | 5 de 11 |
+| [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 1 de 2 |
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 4 de 6 |
-| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 19 de 21 |
-| [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 10 de 19 |
+| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 20 de 21 |
+| [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 11 de 19 |
 | [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 271 arquivos |
 | [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites | 95 de 95 |
 | [`gratis_da_internet`](gratis_da_internet) | Itens e cenários de esporte de outros autores, com uso grátis | 19 de 19 |
@@ -25,9 +25,14 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 ## [Personagens chibi](personagens_chibi)
 
 <a href="personagens_chibi"><img src="previas/mini/chibi_barbaro.jpg" width="130" alt="Chibi bárbaro" title="Chibi bárbaro"></a>
+<a href="personagens_chibi"><img src="previas/mini/chibi_cavaleiro_do_raio.jpg" width="130" alt="Chibi cavaleiro do raio" title="Chibi cavaleiro do raio"></a>
 <a href="personagens_chibi"><img src="previas/mini/chibi_cavaleiro_do_gelo.jpg" width="130" alt="Chibi cavaleiro do gelo" title="Chibi cavaleiro do gelo"></a>
 <a href="personagens_chibi"><img src="previas/mini/chibi_serpente.jpg" width="130" alt="Chibi serpente" title="Chibi serpente"></a>
 <a href="personagens_chibi"><img src="previas/mini/chibi_vulcao.jpg" width="130" alt="Chibi vulcão" title="Chibi vulcão"></a>
+
+## [Personagens reais](personagens_reais)
+
+<a href="personagens_reais"><img src="previas/mini/homem.jpg" width="130" alt="Homem" title="Homem"></a>
 
 ## [Personagens do Explorer](personagens_explorer)
 
@@ -60,6 +65,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 <a href="armas"><img src="previas/mini/machado_esmeralda.jpg" width="130" alt="Machado esmeralda" title="Machado esmeralda"></a>
 <a href="armas"><img src="previas/mini/martelo_vulcanico.jpg" width="130" alt="Martelo vulcânico" title="Martelo vulcânico"></a>
 <a href="armas"><img src="previas/mini/amuleto_do_dragao.jpg" width="130" alt="Amuleto do dragão" title="Amuleto do dragão"></a>
+<a href="armas"><img src="previas/mini/bracal_dourado.jpg" width="130" alt="Braçal dourado" title="Braçal dourado"></a>
 <a href="armas"><img src="previas/mini/espada_flamejante.jpg" width="130" alt="Espada flamejante" title="Espada flamejante"></a>
 <a href="armas"><img src="previas/mini/mao_robotica.jpg" width="130" alt="Mão robótica" title="Mão robótica"></a>
 <a href="armas"><img src="previas/mini/bracal_do_raio.jpg" width="130" alt="Braçal do raio" title="Braçal do raio"></a>
@@ -73,6 +79,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 <a href="objetos"><img src="previas/mini/tenis_branco.jpg" width="130" alt="Tênis branco" title="Tênis branco"></a>
 <a href="objetos"><img src="previas/mini/bone.jpg" width="130" alt="Boné" title="Boné"></a>
 <a href="objetos"><img src="previas/mini/mochila_de_couro.jpg" width="130" alt="Mochila de couro" title="Mochila de couro"></a>
+<a href="objetos"><img src="previas/mini/celular.jpg" width="130" alt="Celular" title="Celular"></a>
 <a href="objetos"><img src="previas/mini/mapa.jpg" width="130" alt="Mapa" title="Mapa"></a>
 <a href="objetos"><img src="previas/mini/cantil.jpg" width="130" alt="Cantil" title="Cantil"></a>
 <a href="objetos"><img src="previas/mini/chaves.jpg" width="130" alt="Chaves" title="Chaves"></a>
