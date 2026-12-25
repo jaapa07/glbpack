@@ -8,9 +8,9 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande | 5 de 11 |
 | [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 2 de 2 |
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
-| [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 4 de 6 |
+| [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, lata de lixo, luminária e caixa | 4 de 6 |
 | [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 20 de 21 |
-| [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 11 de 19 |
+| [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 12 de 19 |
 | [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 271 arquivos |
 | [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites | 95 de 95 |
 | [`gratis_da_internet`](gratis_da_internet) | Itens e cenários de esporte de outros autores, com uso grátis | 19 de 19 |
@@ -76,6 +76,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 ## [Objetos](objetos)
 
 <a href="objetos"><img src="previas/mini/tenis_de_couro.jpg" width="130" alt="Tênis de couro" title="Tênis de couro"></a>
+<a href="objetos"><img src="previas/mini/bolsa_tiracolo.jpg" width="130" alt="Bolsa tiracolo" title="Bolsa tiracolo"></a>
 <a href="objetos"><img src="previas/mini/jaqueta_jeans.jpg" width="130" alt="Jaqueta jeans" title="Jaqueta jeans"></a>
 <a href="objetos"><img src="previas/mini/tenis_branco.jpg" width="130" alt="Tênis branco" title="Tênis branco"></a>
 <a href="objetos"><img src="previas/mini/bone.jpg" width="130" alt="Boné" title="Boné"></a>

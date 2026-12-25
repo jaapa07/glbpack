@@ -1,6 +1,6 @@
 # Cenário
 
-Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas. Prontas: 4 de 6.
+Peças realistas para montar o ambiente: banco, lata de lixo, luminária e caixa. Prontas: 4 de 6.
 
 Clique na imagem para ver a peça de todos os lados e no nome para abrir o arquivo.
 
@@ -13,7 +13,7 @@ Clique na imagem para ver a peça de todos os lados e no nome para abrir o arqui
 </tr>
 </table>
 
-## Ainda em produção
+## Ainda não feitas
 
 - Cone de trânsito
 - Caixote aberto

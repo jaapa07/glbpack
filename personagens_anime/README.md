@@ -13,7 +13,7 @@ Clique na imagem para ver a peça de todos os lados e no nome para abrir o arqui
 </tr>
 </table>
 
-## Ainda em produção
+## Ainda não feitas
 
 - Guerreiro sombrio
 - Arqueiro do vento
