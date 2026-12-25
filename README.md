@@ -8,8 +8,8 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande | 3 de 11 |
 | [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 0 de 2 |
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
-| [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 1 de 6 |
-| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 8 de 21 |
+| [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 4 de 6 |
+| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 13 de 21 |
 | [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 1 de 19 |
 | [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 271 arquivos |
 | [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites | 95 de 95 |
@@ -38,6 +38,9 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 ## [Cenário](cenario)
 
+<a href="cenario"><img src="previas/mini/lata_de_lixo.jpg" width="130" alt="Lata de lixo" title="Lata de lixo"></a>
+<a href="cenario"><img src="previas/mini/luminaria_de_parede.jpg" width="130" alt="Luminária de parede" title="Luminária de parede"></a>
+<a href="cenario"><img src="previas/mini/banco_de_praca.jpg" width="130" alt="Banco de praça" title="Banco de praça"></a>
 <a href="cenario"><img src="previas/mini/caixa_de_madeira.jpg" width="130" alt="Caixa de madeira" title="Caixa de madeira"></a>
 
 ## [Armas e acessórios](armas)
@@ -47,9 +50,14 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 <a href="armas"><img src="previas/mini/espada_do_raio.jpg" width="130" alt="Espada do raio" title="Espada do raio"></a>
 <a href="armas"><img src="previas/mini/machado_de_gelo.jpg" width="130" alt="Machado de gelo" title="Machado de gelo"></a>
 <a href="armas"><img src="previas/mini/escudo_do_paladino.jpg" width="130" alt="Escudo do paladino" title="Escudo do paladino"></a>
+<a href="armas"><img src="previas/mini/martelo_de_luz.jpg" width="130" alt="Martelo de luz" title="Martelo de luz"></a>
 <a href="armas"><img src="previas/mini/machado_esmeralda.jpg" width="130" alt="Machado esmeralda" title="Machado esmeralda"></a>
 <a href="armas"><img src="previas/mini/martelo_vulcanico.jpg" width="130" alt="Martelo vulcânico" title="Martelo vulcânico"></a>
 <a href="armas"><img src="previas/mini/espada_flamejante.jpg" width="130" alt="Espada flamejante" title="Espada flamejante"></a>
+<a href="armas"><img src="previas/mini/mao_robotica.jpg" width="130" alt="Mão robótica" title="Mão robótica"></a>
+<a href="armas"><img src="previas/mini/bracal_do_raio.jpg" width="130" alt="Braçal do raio" title="Braçal do raio"></a>
+<a href="armas"><img src="previas/mini/soqueira_sombria.jpg" width="130" alt="Soqueira sombria" title="Soqueira sombria"></a>
+<a href="armas"><img src="previas/mini/bracelete_sombrio.jpg" width="130" alt="Bracelete sombrio" title="Bracelete sombrio"></a>
 
 ## [Objetos](objetos)
 
