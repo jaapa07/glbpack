@@ -17,6 +17,8 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 ## [Personagens anime](personagens_anime)
 
+![Personagens anime lado a lado](previas/personagens.jpg)
+
 <a href="personagens_anime"><img src="previas/mini/guerreiro_dourado.jpg" width="130" alt="Guerreiro dourado" title="Guerreiro dourado"></a>
 <a href="personagens_anime"><img src="previas/mini/guerreiro_flamejante.jpg" width="130" alt="Guerreiro flamejante" title="Guerreiro flamejante"></a>
 <a href="personagens_anime"><img src="previas/mini/guerreiro_do_raio.jpg" width="130" alt="Guerreiro do raio" title="Guerreiro do raio"></a>
@@ -24,6 +26,8 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 <a href="personagens_anime"><img src="previas/mini/guerreiro_solar.jpg" width="130" alt="Guerreiro solar" title="Guerreiro solar"></a>
 
 ## [Personagens chibi](personagens_chibi)
+
+![Personagens chibi lado a lado](previas/chibis.jpg)
 
 <a href="personagens_chibi"><img src="previas/mini/chibi_barbaro.jpg" width="130" alt="Chibi bárbaro" title="Chibi bárbaro"></a>
 <a href="personagens_chibi"><img src="previas/mini/chibi_cavaleiro_do_raio.jpg" width="130" alt="Chibi cavaleiro do raio" title="Chibi cavaleiro do raio"></a>
@@ -46,12 +50,16 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 ## [Cenário](cenario)
 
+![Praça montada com as peças de cenário](previas/cenario.jpg)
+
 <a href="cenario"><img src="previas/mini/lata_de_lixo.jpg" width="130" alt="Lata de lixo" title="Lata de lixo"></a>
 <a href="cenario"><img src="previas/mini/luminaria_de_parede.jpg" width="130" alt="Luminária de parede" title="Luminária de parede"></a>
 <a href="cenario"><img src="previas/mini/banco_de_praca.jpg" width="130" alt="Banco de praça" title="Banco de praça"></a>
 <a href="cenario"><img src="previas/mini/caixa_de_madeira.jpg" width="130" alt="Caixa de madeira" title="Caixa de madeira"></a>
 
 ## [Armas e acessórios](armas)
+
+![Todas as armas e acessórios](previas/armas.jpg)
 
 <a href="armas"><img src="previas/mini/cajado_do_dragao.jpg" width="130" alt="Cajado do dragão" title="Cajado do dragão"></a>
 <a href="armas"><img src="previas/mini/espada_de_lava.jpg" width="130" alt="Espada de lava" title="Espada de lava"></a>
