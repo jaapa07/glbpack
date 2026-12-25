@@ -11,6 +11,31 @@
 </tr>
 </table>
 
+## Quadros de movimento
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="quadros/orc_frente.png"><img src="../../previas/herois_orc_quadros_orc_frente.jpg" width="110" alt="de frente"></a><br><a href="quadros/orc_frente.png"><b>de frente</b></a><br><sub>480 × 675</sub></td>
+<td align="center" valign="top"><a href="quadros/orc_lado.png"><img src="../../previas/herois_orc_quadros_orc_lado.jpg" width="110" alt="de lado"></a><br><a href="quadros/orc_lado.png"><b>de lado</b></a><br><sub>467 × 657</sub></td>
+<td align="center" valign="top"><a href="quadros/orc_costas.png"><img src="../../previas/herois_orc_quadros_orc_costas.jpg" width="110" alt="de costas"></a><br><a href="quadros/orc_costas.png"><b>de costas</b></a><br><sub>474 × 655</sub></td>
+<td align="center" valign="top"><a href="quadros/orc_la.png"><img src="../../previas/herois_orc_quadros_orc_la.jpg" width="110" alt="andando 1"></a><br><a href="quadros/orc_la.png"><b>andando 1</b></a><br><sub>467 × 645</sub></td>
+<td align="center" valign="top"><a href="quadros/orc_lm.png"><img src="../../previas/herois_orc_quadros_orc_lm.jpg" width="110" alt="andando 2"></a><br><a href="quadros/orc_lm.png"><b>andando 2</b></a><br><sub>468 × 644</sub></td>
+<td align="center" valign="top"><a href="quadros/orc_lp.png"><img src="../../previas/herois_orc_quadros_orc_lp.jpg" width="110" alt="andando 3"></a><br><a href="quadros/orc_lp.png"><b>andando 3</b></a><br><sub>468 × 645</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="quadros/orc_f1.png"><img src="../../previas/herois_orc_quadros_orc_f1.jpg" width="110" alt="de frente, passo 1"></a><br><a href="quadros/orc_f1.png"><b>de frente, passo 1</b></a><br><sub>480 × 674</sub></td>
+<td align="center" valign="top"><a href="quadros/orc_f2.png"><img src="../../previas/herois_orc_quadros_orc_f2.jpg" width="110" alt="de frente, passo 2"></a><br><a href="quadros/orc_f2.png"><b>de frente, passo 2</b></a><br><sub>480 × 674</sub></td>
+<td align="center" valign="top"><a href="quadros/orc_c1.png"><img src="../../previas/herois_orc_quadros_orc_c1.jpg" width="110" alt="de costas, passo 1"></a><br><a href="quadros/orc_c1.png"><b>de costas, passo 1</b></a><br><sub>474 × 653</sub></td>
+<td align="center" valign="top"><a href="quadros/orc_c2.png"><img src="../../previas/herois_orc_quadros_orc_c2.jpg" width="110" alt="de costas, passo 2"></a><br><a href="quadros/orc_c2.png"><b>de costas, passo 2</b></a><br><sub>474 × 642</sub></td>
+<td align="center" valign="top"><a href="quadros/orc_ga.png"><img src="../../previas/herois_orc_quadros_orc_ga.jpg" width="110" alt="golpe 1"></a><br><a href="quadros/orc_ga.png"><b>golpe 1</b></a><br><sub>425 × 708</sub></td>
+<td align="center" valign="top"><a href="quadros/orc_gb.png"><img src="../../previas/herois_orc_quadros_orc_gb.jpg" width="110" alt="golpe 2"></a><br><a href="quadros/orc_gb.png"><b>golpe 2</b></a><br><sub>811 × 530</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="quadros/orc_dash.png"><img src="../../previas/herois_orc_quadros_orc_dash.jpg" width="110" alt="corrida"></a><br><a href="quadros/orc_dash.png"><b>corrida</b></a><br><sub>813 × 506</sub></td>
+<td align="center" valign="top"><a href="quadros/orc_dor.png"><img src="../../previas/herois_orc_quadros_orc_dor.jpg" width="110" alt="ferido"></a><br><a href="quadros/orc_dor.png"><b>ferido</b></a><br><sub>561 × 608</sub></td>
+</tr>
+</table>
+
 ## Rostos
 
 <table>

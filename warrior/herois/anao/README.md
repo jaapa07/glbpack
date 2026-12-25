@@ -11,6 +11,31 @@
 </tr>
 </table>
 
+## Quadros de movimento
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="quadros/anao_frente.png"><img src="../../previas/herois_anao_quadros_anao_frente.jpg" width="110" alt="de frente"></a><br><a href="quadros/anao_frente.png"><b>de frente</b></a><br><sub>501 × 640</sub></td>
+<td align="center" valign="top"><a href="quadros/anao_lado.png"><img src="../../previas/herois_anao_quadros_anao_lado.jpg" width="110" alt="de lado"></a><br><a href="quadros/anao_lado.png"><b>de lado</b></a><br><sub>443 × 620</sub></td>
+<td align="center" valign="top"><a href="quadros/anao_costas.png"><img src="../../previas/herois_anao_quadros_anao_costas.jpg" width="110" alt="de costas"></a><br><a href="quadros/anao_costas.png"><b>de costas</b></a><br><sub>419 × 651</sub></td>
+<td align="center" valign="top"><a href="quadros/anao_la.png"><img src="../../previas/herois_anao_quadros_anao_la.jpg" width="110" alt="andando 1"></a><br><a href="quadros/anao_la.png"><b>andando 1</b></a><br><sub>443 × 612</sub></td>
+<td align="center" valign="top"><a href="quadros/anao_lm.png"><img src="../../previas/herois_anao_quadros_anao_lm.jpg" width="110" alt="andando 2"></a><br><a href="quadros/anao_lm.png"><b>andando 2</b></a><br><sub>443 × 611</sub></td>
+<td align="center" valign="top"><a href="quadros/anao_lp.png"><img src="../../previas/herois_anao_quadros_anao_lp.jpg" width="110" alt="andando 3"></a><br><a href="quadros/anao_lp.png"><b>andando 3</b></a><br><sub>443 × 607</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="quadros/anao_f1.png"><img src="../../previas/herois_anao_quadros_anao_f1.jpg" width="110" alt="de frente, passo 1"></a><br><a href="quadros/anao_f1.png"><b>de frente, passo 1</b></a><br><sub>501 × 629</sub></td>
+<td align="center" valign="top"><a href="quadros/anao_f2.png"><img src="../../previas/herois_anao_quadros_anao_f2.jpg" width="110" alt="de frente, passo 2"></a><br><a href="quadros/anao_f2.png"><b>de frente, passo 2</b></a><br><sub>501 × 632</sub></td>
+<td align="center" valign="top"><a href="quadros/anao_c1.png"><img src="../../previas/herois_anao_quadros_anao_c1.jpg" width="110" alt="de costas, passo 1"></a><br><a href="quadros/anao_c1.png"><b>de costas, passo 1</b></a><br><sub>433 × 644</sub></td>
+<td align="center" valign="top"><a href="quadros/anao_c2.png"><img src="../../previas/herois_anao_quadros_anao_c2.jpg" width="110" alt="de costas, passo 2"></a><br><a href="quadros/anao_c2.png"><b>de costas, passo 2</b></a><br><sub>428 × 634</sub></td>
+<td align="center" valign="top"><a href="quadros/anao_ga.png"><img src="../../previas/herois_anao_quadros_anao_ga.jpg" width="110" alt="golpe 1"></a><br><a href="quadros/anao_ga.png"><b>golpe 1</b></a><br><sub>391 × 697</sub></td>
+<td align="center" valign="top"><a href="quadros/anao_gb.png"><img src="../../previas/herois_anao_quadros_anao_gb.jpg" width="110" alt="golpe 2"></a><br><a href="quadros/anao_gb.png"><b>golpe 2</b></a><br><sub>779 × 543</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="quadros/anao_dash.png"><img src="../../previas/herois_anao_quadros_anao_dash.jpg" width="110" alt="corrida"></a><br><a href="quadros/anao_dash.png"><b>corrida</b></a><br><sub>753 × 498</sub></td>
+<td align="center" valign="top"><a href="quadros/anao_dor.png"><img src="../../previas/herois_anao_quadros_anao_dor.jpg" width="110" alt="ferido"></a><br><a href="quadros/anao_dor.png"><b>ferido</b></a><br><sub>555 × 614</sub></td>
+</tr>
+</table>
+
 ## Rostos
 
 <table>

@@ -11,6 +11,31 @@
 </tr>
 </table>
 
+## Quadros de movimento
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="quadros/gelo_frente.png"><img src="../../previas/herois_gelo_quadros_gelo_frente.jpg" width="110" alt="de frente"></a><br><a href="quadros/gelo_frente.png"><b>de frente</b></a><br><sub>516 × 676</sub></td>
+<td align="center" valign="top"><a href="quadros/gelo_lado.png"><img src="../../previas/herois_gelo_quadros_gelo_lado.jpg" width="110" alt="de lado"></a><br><a href="quadros/gelo_lado.png"><b>de lado</b></a><br><sub>412 × 673</sub></td>
+<td align="center" valign="top"><a href="quadros/gelo_costas.png"><img src="../../previas/herois_gelo_quadros_gelo_costas.jpg" width="110" alt="de costas"></a><br><a href="quadros/gelo_costas.png"><b>de costas</b></a><br><sub>471 × 663</sub></td>
+<td align="center" valign="top"><a href="quadros/gelo_la.png"><img src="../../previas/herois_gelo_quadros_gelo_la.jpg" width="110" alt="andando 1"></a><br><a href="quadros/gelo_la.png"><b>andando 1</b></a><br><sub>413 × 659</sub></td>
+<td align="center" valign="top"><a href="quadros/gelo_lm.png"><img src="../../previas/herois_gelo_quadros_gelo_lm.jpg" width="110" alt="andando 2"></a><br><a href="quadros/gelo_lm.png"><b>andando 2</b></a><br><sub>411 × 659</sub></td>
+<td align="center" valign="top"><a href="quadros/gelo_lp.png"><img src="../../previas/herois_gelo_quadros_gelo_lp.jpg" width="110" alt="andando 3"></a><br><a href="quadros/gelo_lp.png"><b>andando 3</b></a><br><sub>411 × 650</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="quadros/gelo_f1.png"><img src="../../previas/herois_gelo_quadros_gelo_f1.jpg" width="110" alt="de frente, passo 1"></a><br><a href="quadros/gelo_f1.png"><b>de frente, passo 1</b></a><br><sub>515 × 681</sub></td>
+<td align="center" valign="top"><a href="quadros/gelo_f2.png"><img src="../../previas/herois_gelo_quadros_gelo_f2.jpg" width="110" alt="de frente, passo 2"></a><br><a href="quadros/gelo_f2.png"><b>de frente, passo 2</b></a><br><sub>491 × 682</sub></td>
+<td align="center" valign="top"><a href="quadros/gelo_c1.png"><img src="../../previas/herois_gelo_quadros_gelo_c1.jpg" width="110" alt="de costas, passo 1"></a><br><a href="quadros/gelo_c1.png"><b>de costas, passo 1</b></a><br><sub>471 × 653</sub></td>
+<td align="center" valign="top"><a href="quadros/gelo_c2.png"><img src="../../previas/herois_gelo_quadros_gelo_c2.jpg" width="110" alt="de costas, passo 2"></a><br><a href="quadros/gelo_c2.png"><b>de costas, passo 2</b></a><br><sub>471 × 647</sub></td>
+<td align="center" valign="top"><a href="quadros/gelo_ga.png"><img src="../../previas/herois_gelo_quadros_gelo_ga.jpg" width="110" alt="golpe 1"></a><br><a href="quadros/gelo_ga.png"><b>golpe 1</b></a><br><sub>476 × 709</sub></td>
+<td align="center" valign="top"><a href="quadros/gelo_gb.png"><img src="../../previas/herois_gelo_quadros_gelo_gb.jpg" width="110" alt="golpe 2"></a><br><a href="quadros/gelo_gb.png"><b>golpe 2</b></a><br><sub>736 × 562</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="quadros/gelo_dash.png"><img src="../../previas/herois_gelo_quadros_gelo_dash.jpg" width="110" alt="corrida"></a><br><a href="quadros/gelo_dash.png"><b>corrida</b></a><br><sub>711 × 520</sub></td>
+<td align="center" valign="top"><a href="quadros/gelo_dor.png"><img src="../../previas/herois_gelo_quadros_gelo_dor.jpg" width="110" alt="ferido"></a><br><a href="quadros/gelo_dor.png"><b>ferido</b></a><br><sub>567 × 623</sub></td>
+</tr>
+</table>
+
 ## Rostos
 
 <table>
