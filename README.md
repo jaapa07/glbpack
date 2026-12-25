@@ -10,7 +10,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 4 de 6 |
 | [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 13 de 21 |
-| [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 1 de 19 |
+| [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 3 de 19 |
 | [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 271 arquivos |
 | [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites | 95 de 95 |
 | [`gratis_da_internet`](gratis_da_internet) | Itens e cenários de esporte de outros autores, com uso grátis | 19 de 19 |
@@ -61,6 +61,8 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 ## [Objetos](objetos)
 
+<a href="objetos"><img src="previas/mini/tenis_de_couro.jpg" width="130" alt="Tênis de couro" title="Tênis de couro"></a>
+<a href="objetos"><img src="previas/mini/tenis_branco.jpg" width="130" alt="Tênis branco" title="Tênis branco"></a>
 <a href="objetos"><img src="previas/mini/mochila_de_couro.jpg" width="130" alt="Mochila de couro" title="Mochila de couro"></a>
 
 ## [Warrior](warrior)
@@ -90,6 +92,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 - Medidas em metros, eixo Y para cima, frente virada para +Z, origem no chão e no centro.
 - Os personagens não têm esqueleto nem animação. Para animar, é preciso fazer o rig antes (Blender, por exemplo).
 - As armas vêm separadas dos personagens, que ficam de mãos livres, em pose neutra.
+- Peças em par (tênis de couro, tênis branco) têm dois nós, `_1` e `_2`, que podem ser usados separados.
 - Os personagens de esporte já têm esqueleto, rosto e movimentos: veja [COMO_USAR.md](feito_pelo_claude/COMO_USAR.md).
 
 ```js
