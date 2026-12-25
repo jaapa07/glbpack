@@ -4,13 +4,13 @@ Arte do jogo **Warrior: a Aurora partida**, separada por tipo, para montar cenas
 
 | Pasta | O que tem | Arquivos |
 | --- | --- | --- |
-| [`herois`](herois) | Os seis heróis: poses grandes, quadros de andar e golpear, rostos | 151 |
-| [`moradores`](moradores) | Gente do mundo, de corpo inteiro | 55 |
+| [`herois`](herois) | Os seis heróis: poses grandes, quadros de andar e golpear, rostos | 156 |
+| [`moradores`](moradores) | Gente do mundo, de corpo inteiro | 67 |
 | [`guardas`](guardas) | Os dez guardas de Valdoro | 10 |
 | [`inimigos`](inimigos) | Inimigos e chefes | 60 |
 | [`objetos`](objetos) | Baús, braseiros, fendas e outras peças de cenário | 22 |
 | [`armas`](armas) | Armas e habilidades de cada herói | 39 |
-| [`itens`](itens) | Ícones de poção, erva, minério e tesouros | 49 |
+| [`itens`](itens) | Ícones de poção, erva, minério e tesouros | 55 |
 | [`efeitos`](efeitos) | Efeitos de golpe e magia | 5 |
 | [`cenarios`](cenarios) | Pinturas do mundo, dos interiores e das batalhas | 21 |
 | [`mapa`](mapa) | Mapa do mundo | 1 |
