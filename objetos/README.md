@@ -1,6 +1,6 @@
 # Objetos
 
-Roupas e objetos realistas do dia a dia. Prontas: 3 de 19.
+Roupas e objetos realistas do dia a dia. Prontas: 4 de 19.
 
 Clique na imagem para ver a peça de todos os lados e no nome para abrir o arquivo.
 
@@ -9,6 +9,7 @@ Clique na imagem para ver a peça de todos os lados e no nome para abrir o arqui
 <td align="center" valign="top" width="25%"><a href="../previas/tenis_de_couro.jpg"><img src="../previas/mini/tenis_de_couro.jpg" width="190" alt="Tênis de couro"></a><br><a href="tenis_de_couro.glb"><b>Tênis de couro</b></a><br><sub>o par da folha da mulher<br>29 cm, 40 mil triângulos, 1,7 MB</sub></td>
 <td align="center" valign="top" width="25%"><a href="../previas/tenis_branco.jpg"><img src="../previas/mini/tenis_branco.jpg" width="190" alt="Tênis branco"></a><br><a href="tenis_branco.glb"><b>Tênis branco</b></a><br><sub>o par com listras azul-marinho<br>29 cm, 40 mil triângulos, 1,5 MB</sub></td>
 <td align="center" valign="top" width="25%"><a href="../previas/mochila_de_couro.jpg"><img src="../previas/mini/mochila_de_couro.jpg" width="190" alt="Mochila de couro"></a><br><a href="mochila_de_couro.glb"><b>Mochila de couro</b></a><br><sub>marrom com fivelas<br>45 cm, 40 mil triângulos, 1,9 MB</sub></td>
+<td align="center" valign="top" width="25%"><a href="../previas/chaves.jpg"><img src="../previas/mini/chaves.jpg" width="190" alt="Chaves"></a><br><a href="chaves.glb"><b>Chaves</b></a><br><sub>duas chaves com chaveiro de couro<br>10 cm, 35 mil triângulos, 1,6 MB</sub></td>
 </tr>
 </table>
 
@@ -25,7 +26,6 @@ Clique na imagem para ver a peça de todos os lados e no nome para abrir o arqui
 - Celular
 - Mapa
 - Cantil
-- Chaves
 - Câmera fotográfica
 - Canivete
 - Carteira

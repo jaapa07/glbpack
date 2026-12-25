@@ -9,8 +9,8 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 0 de 2 |
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 4 de 6 |
-| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 13 de 21 |
-| [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 3 de 19 |
+| [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 14 de 21 |
+| [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 4 de 19 |
 | [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 271 arquivos |
 | [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites | 95 de 95 |
 | [`gratis_da_internet`](gratis_da_internet) | Itens e cenários de esporte de outros autores, com uso grátis | 19 de 19 |
@@ -50,6 +50,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 <a href="armas"><img src="previas/mini/espada_de_lava.jpg" width="130" alt="Espada de lava" title="Espada de lava"></a>
 <a href="armas"><img src="previas/mini/espada_do_raio.jpg" width="130" alt="Espada do raio" title="Espada do raio"></a>
 <a href="armas"><img src="previas/mini/machado_de_gelo.jpg" width="130" alt="Machado de gelo" title="Machado de gelo"></a>
+<a href="armas"><img src="previas/mini/punho_de_fogo.jpg" width="130" alt="Punho de fogo" title="Punho de fogo"></a>
 <a href="armas"><img src="previas/mini/escudo_do_paladino.jpg" width="130" alt="Escudo do paladino" title="Escudo do paladino"></a>
 <a href="armas"><img src="previas/mini/martelo_de_luz.jpg" width="130" alt="Martelo de luz" title="Martelo de luz"></a>
 <a href="armas"><img src="previas/mini/machado_esmeralda.jpg" width="130" alt="Machado esmeralda" title="Machado esmeralda"></a>
@@ -65,6 +66,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 <a href="objetos"><img src="previas/mini/tenis_de_couro.jpg" width="130" alt="Tênis de couro" title="Tênis de couro"></a>
 <a href="objetos"><img src="previas/mini/tenis_branco.jpg" width="130" alt="Tênis branco" title="Tênis branco"></a>
 <a href="objetos"><img src="previas/mini/mochila_de_couro.jpg" width="130" alt="Mochila de couro" title="Mochila de couro"></a>
+<a href="objetos"><img src="previas/mini/chaves.jpg" width="130" alt="Chaves" title="Chaves"></a>
 
 ## [Warrior](warrior)
 
