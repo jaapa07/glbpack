@@ -11,7 +11,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, lata de lixo, luminária e caixa | 4 de 6 |
 | [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 21 de 21 |
 | [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 12 de 19 |
-| [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 271 arquivos |
+| [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 430 arquivos |
 | [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites | 95 de 95 |
 | [`gratis_da_internet`](gratis_da_internet) | Itens e cenários de esporte de outros autores, com uso grátis | 19 de 19 |
 
