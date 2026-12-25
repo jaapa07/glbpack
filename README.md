@@ -6,7 +6,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | --- | --- | --- |
 | [`personagens_anime`](personagens_anime) | Lutadores adultos em estilo anime de batalha | 4 de 8 |
 | [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande | 5 de 11 |
-| [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 1 de 2 |
+| [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 2 de 2 |
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, cone, lata de lixo, luminária e caixas | 4 de 6 |
 | [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 20 de 21 |
@@ -32,6 +32,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 ## [Personagens reais](personagens_reais)
 
+<a href="personagens_reais"><img src="previas/mini/mulher.jpg" width="130" alt="Mulher" title="Mulher"></a>
 <a href="personagens_reais"><img src="previas/mini/homem.jpg" width="130" alt="Homem" title="Homem"></a>
 
 ## [Personagens do Explorer](personagens_explorer)
