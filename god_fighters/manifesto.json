@@ -1,0 +1,93 @@
+{
+ "rebite": {
+  "guarda": {
+   "x": 0,
+   "y": 0,
+   "largura": 175,
+   "altura": 243,
+   "pe_x": 83,
+   "pe_y": 241
+  },
+  "corrida": {
+   "x": 177,
+   "y": 0,
+   "largura": 214,
+   "altura": 226,
+   "pe_x": 99,
+   "pe_y": 225
+  },
+  "pulo": {
+   "x": 393,
+   "y": 0,
+   "largura": 189,
+   "altura": 256,
+   "pe_x": 84,
+   "pe_y": 262
+  },
+  "soco": {
+   "x": 584,
+   "y": 0,
+   "largura": 231,
+   "altura": 241,
+   "pe_x": 84,
+   "pe_y": 240
+  },
+  "chute": {
+   "x": 0,
+   "y": 258,
+   "largura": 253,
+   "altura": 252,
+   "pe_x": 87,
+   "pe_y": 250
+  },
+  "poder": {
+   "x": 255,
+   "y": 258,
+   "largura": 231,
+   "altura": 235,
+   "pe_x": 104,
+   "pe_y": 234
+  },
+  "apanhando": {
+   "x": 488,
+   "y": 258,
+   "largura": 191,
+   "altura": 247,
+   "pe_x": 98,
+   "pe_y": 246
+  },
+  "vitoria": {
+   "x": 681,
+   "y": 258,
+   "largura": 167,
+   "altura": 288,
+   "pe_x": 74,
+   "pe_y": 286
+  }
+ },
+ "efeitos": {
+  "largura": 192,
+  "altura": 128,
+  "linhas": [
+   "gelo",
+   "fogo",
+   "vento",
+   "sombra"
+  ],
+  "colunas": [
+   "giro",
+   "cometa",
+   "estouro",
+   "campo"
+  ]
+ },
+ "golpes": {
+  "quadros": 8,
+  "fogo": 128,
+  "gelo": 160,
+  "vento": 160,
+  "raio": 160,
+  "terra": 160,
+  "direcao": "direita"
+ }
+}
