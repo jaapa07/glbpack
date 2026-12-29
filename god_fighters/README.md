@@ -9,6 +9,16 @@ Arte 2D do jogo **God Fighters**, separada por tipo. Jogo: <https://jaapa07.gith
 | [`golpes`](golpes) | Cinco golpes animados, 8 quadros cada | 5 |
 | [`efeitos`](efeitos) | 16 efeitos parados: giro, cometa, estouro e campo de cada elemento, mais a folha | 17 |
 | [`cenarios`](cenarios) | As arenas do jogo | 14 |
+| [`trajes`](trajes) | Os cinco trajes de cada lutador: rival, festa, ouro, sombra e eclipse | 360 |
+| [`impactos`](impactos) | Faísca de impacto e rastro de golpe por elemento, fumaça e explosão | 8 |
+| [`ajudantes`](ajudantes) | Ajudantes chamados durante a luta | 20 |
+| [`temperos`](temperos) | Temperos que melhoram o lutador | 8 |
+| [`objetos`](objetos) | Caixa, barril, vaso e bola de arremessar | 4 |
+| [`icones`](icones) | Ícones dos menus | 69 |
+| [`logo`](logo) | Logo, capa e ícones do aplicativo | 7 |
+| [`originais`](originais) | Folhas como saíram do gerador, antes do recorte | 11 |
+| [`fichas.json`](fichas.json) | Nome, tipo, descrição, poderes e atributos dos 73 lutadores | 1 |
+| [`PROMPTS.md`](PROMPTS.md) | Textos para gerar mais arte no mesmo estilo | 1 |
 
 ## Rebite
 
@@ -163,6 +173,26 @@ Fogo, gelo, vento, raio e terra, um por linha.
 <td align="center"><a href="cenarios/14-pico-nevado.jpg"><img src="previas/cenario-14-pico-nevado.jpg" width="230" alt="14-pico-nevado.jpg"></a></td>
 </tr>
 </table>
+
+## Trajes
+
+![O Thor nos seis trajes](previas/trajes.jpg)
+
+## Impactos
+
+![Impactos](previas/impactos.jpg)
+
+## Objetos, ajudantes e temperos
+
+![Objetos, ajudantes e temperos](previas/itens.jpg)
+
+## Ícones
+
+![Ícones dos menus](previas/icones.jpg)
+
+## Originais
+
+![Folhas originais](previas/originais.jpg)
 
 ## Como usar
 

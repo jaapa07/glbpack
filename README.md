@@ -12,7 +12,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 21 de 21 |
 | [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 12 de 19 |
 | [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 453 arquivos |
-| [`god_fighters`](god_fighters) | Arte 2D do jogo God Fighters: lutadores, golpes animados, efeitos e cenários | 117 arquivos |
+| [`god_fighters`](god_fighters) | Arte 2D do jogo God Fighters: lutadores, trajes, golpes animados, efeitos, cenários, ícones, logo e folhas originais | 604 arquivos |
 | [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites | 95 de 95 |
 | [`gratis_da_internet`](gratis_da_internet) | Itens e cenários de esporte de outros autores, com uso grátis | 19 de 19 |
 
