@@ -6978,6 +6978,888 @@
    ]
   }
  ],
+ "lutadores": [
+  {
+   "id": "guerreiro_dourado",
+   "titulo": "Guerreiro dourado",
+   "corpo": "anime",
+   "altura": 1.88,
+   "arquivo": "../personagens_anime/animados/guerreiro_dourado.glb",
+   "parado": "../personagens_anime/guerreiro_dourado.glb",
+   "movimentos": [
+    {
+     "nome": "idle",
+     "rotulo": "Parado em guarda",
+     "segundos": 3.2,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "attack",
+     "rotulo": "Ataque: jab, direto e chute",
+     "segundos": 1.95,
+     "repete": false,
+     "usa": [],
+     "contato": 0.215,
+     "golpes": [
+      0.215,
+      0.45,
+      0.775
+     ],
+     "passos": [
+      0.205,
+      1.15,
+      1.36
+     ],
+     "pontos_golpes": [
+      [
+       -0.027,
+       1.409,
+       0.905
+      ],
+      [
+       0.094,
+       1.41,
+       1.045
+      ],
+      [
+       -0.027,
+       1.198,
+       1.196
+      ]
+     ]
+    },
+    {
+     "nome": "defend",
+     "rotulo": "Defesa",
+     "segundos": 2.45,
+     "repete": false,
+     "usa": [],
+     "guarda_de": 0.215,
+     "contato": 0.575,
+     "guarda_ate": 1.24,
+     "abre": 1.38,
+     "passos": [
+      1.76,
+      1.98
+     ]
+    },
+    {
+     "nome": "power",
+     "rotulo": "Soltar poder",
+     "segundos": 4.3,
+     "repete": false,
+     "usa": [],
+     "carrega_de": 0.62,
+     "solta_poder": 2.0,
+     "poder_ate": 2.92,
+     "passos": [
+      0.26,
+      1.965,
+      3.66,
+      3.88
+     ],
+     "ponto_poder": [
+      0.01,
+      1.232,
+      1.024
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guerreiro_flamejante",
+   "titulo": "Guerreiro flamejante",
+   "corpo": "anime",
+   "altura": 1.85,
+   "arquivo": "../personagens_anime/animados/guerreiro_flamejante.glb",
+   "parado": "../personagens_anime/guerreiro_flamejante.glb",
+   "movimentos": [
+    {
+     "nome": "idle",
+     "rotulo": "Parado em guarda",
+     "segundos": 3.2,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "attack",
+     "rotulo": "Ataque: jab, direto e chute",
+     "segundos": 1.95,
+     "repete": false,
+     "usa": [],
+     "contato": 0.215,
+     "golpes": [
+      0.215,
+      0.45,
+      0.775
+     ],
+     "passos": [
+      0.205,
+      1.15,
+      1.36
+     ],
+     "pontos_golpes": [
+      [
+       -0.038,
+       1.456,
+       1.017
+      ],
+      [
+       0.105,
+       1.448,
+       1.157
+      ],
+      [
+       -0.02,
+       1.22,
+       1.255
+      ]
+     ]
+    },
+    {
+     "nome": "defend",
+     "rotulo": "Defesa",
+     "segundos": 2.45,
+     "repete": false,
+     "usa": [],
+     "guarda_de": 0.215,
+     "contato": 0.575,
+     "guarda_ate": 1.24,
+     "abre": 1.38,
+     "passos": [
+      1.76,
+      1.98
+     ]
+    },
+    {
+     "nome": "power",
+     "rotulo": "Soltar poder",
+     "segundos": 4.3,
+     "repete": false,
+     "usa": [],
+     "carrega_de": 0.62,
+     "solta_poder": 2.0,
+     "poder_ate": 2.92,
+     "passos": [
+      0.26,
+      1.965,
+      3.66,
+      3.88
+     ],
+     "ponto_poder": [
+      0.009,
+      1.266,
+      1.141
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guerreiro_do_raio",
+   "titulo": "Guerreiro do raio",
+   "corpo": "anime",
+   "altura": 1.82,
+   "arquivo": "../personagens_anime/animados/guerreiro_do_raio.glb",
+   "parado": "../personagens_anime/guerreiro_do_raio.glb",
+   "movimentos": [
+    {
+     "nome": "idle",
+     "rotulo": "Parado em guarda",
+     "segundos": 3.2,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "attack",
+     "rotulo": "Ataque: jab, direto e chute",
+     "segundos": 1.95,
+     "repete": false,
+     "usa": [],
+     "contato": 0.215,
+     "golpes": [
+      0.215,
+      0.45,
+      0.775
+     ],
+     "passos": [
+      0.205,
+      1.15,
+      1.36
+     ],
+     "pontos_golpes": [
+      [
+       -0.051,
+       1.355,
+       0.863
+      ],
+      [
+       0.108,
+       1.349,
+       1.01
+      ],
+      [
+       0.03,
+       1.181,
+       1.183
+      ]
+     ]
+    },
+    {
+     "nome": "defend",
+     "rotulo": "Defesa",
+     "segundos": 2.45,
+     "repete": false,
+     "usa": [],
+     "guarda_de": 0.215,
+     "contato": 0.575,
+     "guarda_ate": 1.24,
+     "abre": 1.38,
+     "passos": [
+      1.76,
+      1.98
+     ]
+    },
+    {
+     "nome": "power",
+     "rotulo": "Soltar poder",
+     "segundos": 4.3,
+     "repete": false,
+     "usa": [],
+     "carrega_de": 0.62,
+     "solta_poder": 2.0,
+     "poder_ate": 2.92,
+     "passos": [
+      0.26,
+      1.965,
+      3.66,
+      3.88
+     ],
+     "ponto_poder": [
+      0.006,
+      1.167,
+      0.993
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guerreiro_sombrio",
+   "titulo": "Guerreiro sombrio",
+   "corpo": "anime",
+   "altura": 1.92,
+   "arquivo": "../personagens_anime/animados/guerreiro_sombrio.glb",
+   "parado": "../personagens_anime/guerreiro_sombrio.glb",
+   "movimentos": [
+    {
+     "nome": "idle",
+     "rotulo": "Parado em guarda",
+     "segundos": 3.2,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "attack",
+     "rotulo": "Ataque: jab, direto e chute",
+     "segundos": 1.95,
+     "repete": false,
+     "usa": [],
+     "contato": 0.215,
+     "golpes": [
+      0.215,
+      0.45,
+      0.775
+     ],
+     "passos": [
+      0.205,
+      1.15,
+      1.36
+     ],
+     "pontos_golpes": [
+      [
+       -0.048,
+       1.444,
+       1.022
+      ],
+      [
+       0.103,
+       1.442,
+       1.179
+      ],
+      [
+       -0.018,
+       1.249,
+       1.242
+      ]
+     ]
+    },
+    {
+     "nome": "defend",
+     "rotulo": "Defesa",
+     "segundos": 2.45,
+     "repete": false,
+     "usa": [],
+     "guarda_de": 0.215,
+     "contato": 0.575,
+     "guarda_ate": 1.24,
+     "abre": 1.38,
+     "passos": [
+      1.76,
+      1.98
+     ]
+    },
+    {
+     "nome": "power",
+     "rotulo": "Soltar poder",
+     "segundos": 4.3,
+     "repete": false,
+     "usa": [],
+     "carrega_de": 0.62,
+     "solta_poder": 2.0,
+     "poder_ate": 2.92,
+     "passos": [
+      0.26,
+      1.965,
+      3.66,
+      3.88
+     ],
+     "ponto_poder": [
+      0.006,
+      1.256,
+      1.163
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guerreiro_solar",
+   "titulo": "Guerreiro solar",
+   "corpo": "anime",
+   "altura": 1.85,
+   "arquivo": "../personagens_anime/animados/guerreiro_solar.glb",
+   "parado": "../personagens_anime/guerreiro_solar.glb",
+   "movimentos": [
+    {
+     "nome": "idle",
+     "rotulo": "Parado em guarda",
+     "segundos": 3.2,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "attack",
+     "rotulo": "Ataque: jab, direto e chute",
+     "segundos": 1.95,
+     "repete": false,
+     "usa": [],
+     "contato": 0.215,
+     "golpes": [
+      0.215,
+      0.45,
+      0.775
+     ],
+     "passos": [
+      0.205,
+      1.15,
+      1.36
+     ],
+     "pontos_golpes": [
+      [
+       -0.076,
+       1.345,
+       0.94
+      ],
+      [
+       0.131,
+       1.338,
+       1.048
+      ],
+      [
+       -0.024,
+       1.061,
+       1.084
+      ]
+     ]
+    },
+    {
+     "nome": "defend",
+     "rotulo": "Defesa",
+     "segundos": 2.45,
+     "repete": false,
+     "usa": [],
+     "guarda_de": 0.215,
+     "contato": 0.575,
+     "guarda_ate": 1.24,
+     "abre": 1.38,
+     "passos": [
+      1.76,
+      1.98
+     ]
+    },
+    {
+     "nome": "power",
+     "rotulo": "Soltar poder",
+     "segundos": 4.3,
+     "repete": false,
+     "usa": [],
+     "carrega_de": 0.62,
+     "solta_poder": 2.0,
+     "poder_ate": 2.92,
+     "passos": [
+      0.26,
+      1.965,
+      3.66,
+      3.88
+     ],
+     "ponto_poder": [
+      0.006,
+      1.166,
+      1.054
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chibi_barbaro",
+   "titulo": "Chibi bárbaro",
+   "corpo": "chibi",
+   "altura": 1.2,
+   "arquivo": "../personagens_chibi/animados/chibi_barbaro.glb",
+   "parado": "../personagens_chibi/chibi_barbaro.glb",
+   "movimentos": [
+    {
+     "nome": "idle",
+     "rotulo": "Parado em guarda",
+     "segundos": 3.2,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "attack",
+     "rotulo": "Ataque: jab, direto e chute",
+     "segundos": 1.95,
+     "repete": false,
+     "usa": [],
+     "contato": 0.215,
+     "golpes": [
+      0.215,
+      0.45,
+      0.775
+     ],
+     "passos": [
+      0.205,
+      1.15,
+      1.36
+     ],
+     "pontos_golpes": [
+      [
+       -0.018,
+       0.657,
+       0.513
+      ],
+      [
+       0.049,
+       0.641,
+       0.534
+      ],
+      [
+       -0.001,
+       0.515,
+       0.52
+      ]
+     ]
+    },
+    {
+     "nome": "defend",
+     "rotulo": "Defesa",
+     "segundos": 2.45,
+     "repete": false,
+     "usa": [],
+     "guarda_de": 0.215,
+     "contato": 0.575,
+     "guarda_ate": 1.24,
+     "abre": 1.38,
+     "passos": [
+      1.76,
+      1.98
+     ]
+    },
+    {
+     "nome": "power",
+     "rotulo": "Soltar poder",
+     "segundos": 4.3,
+     "repete": false,
+     "usa": [],
+     "carrega_de": 0.62,
+     "solta_poder": 2.0,
+     "poder_ate": 2.92,
+     "passos": [
+      0.26,
+      1.965,
+      3.66,
+      3.88
+     ],
+     "ponto_poder": [
+      0.007,
+      0.579,
+      0.543
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chibi_cavaleiro_do_raio",
+   "titulo": "Chibi cavaleiro do raio",
+   "corpo": "chibi",
+   "altura": 1.2,
+   "arquivo": "../personagens_chibi/animados/chibi_cavaleiro_do_raio.glb",
+   "parado": "../personagens_chibi/chibi_cavaleiro_do_raio.glb",
+   "movimentos": [
+    {
+     "nome": "idle",
+     "rotulo": "Parado em guarda",
+     "segundos": 3.2,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "attack",
+     "rotulo": "Ataque: jab, direto e chute",
+     "segundos": 1.95,
+     "repete": false,
+     "usa": [],
+     "contato": 0.215,
+     "golpes": [
+      0.215,
+      0.45,
+      0.775
+     ],
+     "passos": [
+      0.205,
+      1.15,
+      1.36
+     ],
+     "pontos_golpes": [
+      [
+       -0.026,
+       0.644,
+       0.502
+      ],
+      [
+       0.053,
+       0.619,
+       0.525
+      ],
+      [
+       -0.007,
+       0.49,
+       0.495
+      ]
+     ]
+    },
+    {
+     "nome": "defend",
+     "rotulo": "Defesa",
+     "segundos": 2.45,
+     "repete": false,
+     "usa": [],
+     "guarda_de": 0.215,
+     "contato": 0.575,
+     "guarda_ate": 1.24,
+     "abre": 1.38,
+     "passos": [
+      1.76,
+      1.98
+     ]
+    },
+    {
+     "nome": "power",
+     "rotulo": "Soltar poder",
+     "segundos": 4.3,
+     "repete": false,
+     "usa": [],
+     "carrega_de": 0.62,
+     "solta_poder": 2.0,
+     "poder_ate": 2.92,
+     "passos": [
+      0.26,
+      1.965,
+      3.66,
+      3.88
+     ],
+     "ponto_poder": [
+      0.007,
+      0.568,
+      0.536
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chibi_cavaleiro_do_gelo",
+   "titulo": "Chibi cavaleiro do gelo",
+   "corpo": "chibi",
+   "altura": 1.2,
+   "arquivo": "../personagens_chibi/animados/chibi_cavaleiro_do_gelo.glb",
+   "parado": "../personagens_chibi/chibi_cavaleiro_do_gelo.glb",
+   "movimentos": [
+    {
+     "nome": "idle",
+     "rotulo": "Parado em guarda",
+     "segundos": 3.2,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "attack",
+     "rotulo": "Ataque: jab, direto e chute",
+     "segundos": 1.95,
+     "repete": false,
+     "usa": [],
+     "contato": 0.215,
+     "golpes": [
+      0.215,
+      0.45,
+      0.775
+     ],
+     "passos": [
+      0.205,
+      1.15,
+      1.36
+     ],
+     "pontos_golpes": [
+      [
+       -0.025,
+       0.66,
+       0.477
+      ],
+      [
+       0.044,
+       0.637,
+       0.513
+      ],
+      [
+       0.005,
+       0.52,
+       0.534
+      ]
+     ]
+    },
+    {
+     "nome": "defend",
+     "rotulo": "Defesa",
+     "segundos": 2.45,
+     "repete": false,
+     "usa": [],
+     "guarda_de": 0.215,
+     "contato": 0.575,
+     "guarda_ate": 1.24,
+     "abre": 1.38,
+     "passos": [
+      1.76,
+      1.98
+     ]
+    },
+    {
+     "nome": "power",
+     "rotulo": "Soltar poder",
+     "segundos": 4.3,
+     "repete": false,
+     "usa": [],
+     "carrega_de": 0.62,
+     "solta_poder": 2.0,
+     "poder_ate": 2.92,
+     "passos": [
+      0.26,
+      1.965,
+      3.66,
+      3.88
+     ],
+     "ponto_poder": [
+      0.005,
+      0.582,
+      0.526
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chibi_serpente",
+   "titulo": "Chibi serpente",
+   "corpo": "chibi",
+   "altura": 1.18,
+   "arquivo": "../personagens_chibi/animados/chibi_serpente.glb",
+   "parado": "../personagens_chibi/chibi_serpente.glb",
+   "movimentos": [
+    {
+     "nome": "idle",
+     "rotulo": "Parado em guarda",
+     "segundos": 3.2,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "attack",
+     "rotulo": "Ataque: jab, direto e chute",
+     "segundos": 1.95,
+     "repete": false,
+     "usa": [],
+     "contato": 0.215,
+     "golpes": [
+      0.215,
+      0.45,
+      0.775
+     ],
+     "passos": [
+      0.205,
+      1.15,
+      1.36
+     ],
+     "pontos_golpes": [
+      [
+       0.001,
+       0.642,
+       0.487
+      ],
+      [
+       0.036,
+       0.643,
+       0.51
+      ],
+      [
+       -0.003,
+       0.464,
+       0.507
+      ]
+     ]
+    },
+    {
+     "nome": "defend",
+     "rotulo": "Defesa",
+     "segundos": 2.45,
+     "repete": false,
+     "usa": [],
+     "guarda_de": 0.215,
+     "contato": 0.575,
+     "guarda_ate": 1.24,
+     "abre": 1.38,
+     "passos": [
+      1.76,
+      1.98
+     ]
+    },
+    {
+     "nome": "power",
+     "rotulo": "Soltar poder",
+     "segundos": 4.3,
+     "repete": false,
+     "usa": [],
+     "carrega_de": 0.62,
+     "solta_poder": 2.0,
+     "poder_ate": 2.92,
+     "passos": [
+      0.26,
+      1.965,
+      3.66,
+      3.88
+     ],
+     "ponto_poder": [
+      0.001,
+      0.566,
+      0.524
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chibi_vulcao",
+   "titulo": "Chibi vulcão",
+   "corpo": "chibi",
+   "altura": 1.25,
+   "arquivo": "../personagens_chibi/animados/chibi_vulcao.glb",
+   "parado": "../personagens_chibi/chibi_vulcao.glb",
+   "movimentos": [
+    {
+     "nome": "idle",
+     "rotulo": "Parado em guarda",
+     "segundos": 3.2,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "attack",
+     "rotulo": "Ataque: jab, direto e chute",
+     "segundos": 1.95,
+     "repete": false,
+     "usa": [],
+     "contato": 0.215,
+     "golpes": [
+      0.215,
+      0.45,
+      0.775
+     ],
+     "passos": [
+      0.205,
+      1.15,
+      1.36
+     ],
+     "pontos_golpes": [
+      [
+       -0.031,
+       0.737,
+       0.568
+      ],
+      [
+       0.082,
+       0.692,
+       0.611
+      ],
+      [
+       -0.003,
+       0.579,
+       0.592
+      ]
+     ]
+    },
+    {
+     "nome": "defend",
+     "rotulo": "Defesa",
+     "segundos": 2.45,
+     "repete": false,
+     "usa": [],
+     "guarda_de": 0.215,
+     "contato": 0.575,
+     "guarda_ate": 1.24,
+     "abre": 1.38,
+     "passos": [
+      1.76,
+      1.98
+     ]
+    },
+    {
+     "nome": "power",
+     "rotulo": "Soltar poder",
+     "segundos": 4.3,
+     "repete": false,
+     "usa": [],
+     "carrega_de": 0.62,
+     "solta_poder": 2.0,
+     "poder_ate": 2.92,
+     "passos": [
+      0.26,
+      1.965,
+      3.66,
+      3.88
+     ],
+     "ponto_poder": [
+      0.004,
+      0.625,
+      0.611
+     ]
+    }
+   ]
+  }
+ ],
  "itens": [
   {
    "id": "apito",
@@ -8282,6 +9164,27 @@
     "jump360",
     "jumpFlip",
     "jumpGrab"
+   ]
+  },
+  {
+   "esporte": "luta",
+   "arquivo": "animacoes/luta.glb",
+   "movimentos": [
+    "idle",
+    "attack",
+    "defend",
+    "power"
+   ]
+  },
+  {
+   "esporte": "luta",
+   "corpo": "chibi",
+   "arquivo": "animacoes/luta_chibi.glb",
+   "movimentos": [
+    "idle",
+    "attack",
+    "defend",
+    "power"
    ]
   }
  ],

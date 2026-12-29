@@ -2,7 +2,7 @@
 
 **© 2026 Rodrigo. Todos os direitos reservados.** Para usar, copiar, modificar ou vender as peças desta pasta, é preciso ter autorização do autor.
 
-Os itens e os cenários desta pasta foram modelados do zero. Nos personagens, foram feitos para este pacote a pintura dos uniformes e das roupas, algumas peças de roupa, a montagem das partes, o esqueleto comum, os encaixes, boa parte dos movimentos e os sprites.
+Os itens e os cenários desta pasta foram modelados do zero. Nos personagens, foram feitos para este pacote a pintura dos uniformes e das roupas, algumas peças de roupa, a montagem das partes, o esqueleto comum, os encaixes, boa parte dos movimentos e os sprites. Os movimentos de luta foram feitos do zero; só a mão fechada de `luta.glb` vem dos movimentos de futebol.
 
 ## Partes de outros autores
 

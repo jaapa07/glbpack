@@ -1,6 +1,17 @@
 # Movimentos
 
-122 movimentos sem personagem, só com o esqueleto. Servem para outro boneco com esqueleto do Unreal ou para carregar os movimentos uma vez só.
+126 movimentos sem personagem, só com o esqueleto. Servem para pôr em outro personagem ou para carregar os movimentos uma vez só. O passo a passo está em [Pôr os movimentos em outro personagem](../COMO_USAR.md#pôr-os-movimentos-em-outro-personagem).
+
+## [Luta](luta.glb)
+
+| Movimento | Nome no arquivo | Duração | Em ciclo |
+| --- | --- | --- | --- |
+| Parado em guarda | `idle` | 3,2 s | sim |
+| Ataque: jab, direto e chute | `attack` | 2,0 s | não |
+| Defesa | `defend` | 2,5 s | não |
+| Soltar poder | `power` | 4,3 s | não |
+
+Para personagem de cabeça grande e braço curto, use [`luta_chibi.glb`](luta_chibi.glb): são os mesmos quatro movimentos, ajustados para esse corpo.
 
 ## [Futebol](futebol.glb)
 

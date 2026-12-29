@@ -4,8 +4,8 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 | Pasta | O que tem | Prontas |
 | --- | --- | --- |
-| [`personagens_anime`](personagens_anime) | Lutadores adultos em estilo anime de batalha | 5 de 8 |
-| [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande | 5 de 11 |
+| [`personagens_anime`](personagens_anime) | Lutadores adultos em estilo anime de batalha, parados e com golpes animados | 5 de 8 |
+| [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande, paradas e com golpes animados | 5 de 11 |
 | [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 2 de 2 |
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, lata de lixo, luminária e caixa | 4 de 6 |
@@ -13,7 +13,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 12 de 19 |
 | [`warrior`](warrior) | Arte do jogo Warrior: heróis, moradores, inimigos, objetos, armas, itens, cenários, logo e cenários em 3D | 453 arquivos |
 | [`god_fighters`](god_fighters) | Arte 2D do jogo God Fighters: lutadores, trajes, golpes animados, efeitos, cenários, ícones, logo e folhas originais | 604 arquivos |
-| [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites | 95 de 95 |
+| [`feito_pelo_claude`](feito_pelo_claude) | Futebol, tênis, skate e snow: personagens com movimentos, itens, cenários e sprites. Também os movimentos de luta e a ferramenta para pôr movimentos em outro personagem | 95 de 95 |
 | [`gratis_da_internet`](gratis_da_internet) | Itens e cenários de esporte de outros autores, com uso grátis | 19 de 19 |
 
 ## [Personagens anime](personagens_anime)
@@ -26,6 +26,8 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 <a href="personagens_anime"><img src="previas/mini/guerreiro_sombrio.jpg" width="130" alt="Guerreiro sombrio" title="Guerreiro sombrio"></a>
 <a href="personagens_anime"><img src="previas/mini/guerreiro_solar.jpg" width="130" alt="Guerreiro solar" title="Guerreiro solar"></a>
 
+Com ataque, defesa e poder: [`personagens_anime/animados`](personagens_anime#com-movimentos).
+
 ## [Personagens chibi](personagens_chibi)
 
 ![Personagens chibi lado a lado](previas/chibis.jpg)
@@ -35,6 +37,8 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 <a href="personagens_chibi"><img src="previas/mini/chibi_cavaleiro_do_gelo.jpg" width="130" alt="Chibi cavaleiro do gelo" title="Chibi cavaleiro do gelo"></a>
 <a href="personagens_chibi"><img src="previas/mini/chibi_serpente.jpg" width="130" alt="Chibi serpente" title="Chibi serpente"></a>
 <a href="personagens_chibi"><img src="previas/mini/chibi_vulcao.jpg" width="130" alt="Chibi vulcão" title="Chibi vulcão"></a>
+
+Com ataque, defesa e poder: [`personagens_chibi/animados`](personagens_chibi#com-movimentos).
 
 ## [Personagens reais](personagens_reais)
 
@@ -128,10 +132,12 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 
 - Cada arquivo tem material PBR e textura embutida (2048 × 2048).
 - Medidas em metros, eixo Y para cima, frente virada para +Z, origem no chão e no centro.
-- Os personagens não têm esqueleto nem animação. Para animar, é preciso fazer o rig antes (Blender, por exemplo).
+- Os lutadores anime e chibi têm duas versões: parada, na própria pasta, e com esqueleto e golpes, na pasta `animados`. Veja [Movimentos de luta](feito_pelo_claude/COMO_USAR.md#movimentos-de-luta).
+- Os personagens reais e os do Explorer ainda não têm esqueleto nem animação. Para animar, é preciso fazer o rig antes (Blender, por exemplo).
 - As armas vêm separadas dos personagens, que ficam de mãos livres, em pose neutra.
 - Peças em par (adagas sombrias, manoplas da fera, lâminas esmeralda, tênis de couro, tênis branco) têm dois nós, `_1` e `_2`, que podem ser usados separados.
 - Os personagens de esporte já têm esqueleto, rosto e movimentos: veja [COMO_USAR.md](feito_pelo_claude/COMO_USAR.md).
+- Os movimentos servem em outros personagens que tenham esqueleto: veja [Pôr os movimentos em outro personagem](feito_pelo_claude/COMO_USAR.md#pôr-os-movimentos-em-outro-personagem).
 
 ```js
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';

@@ -16,6 +16,22 @@ Clique na imagem para ver a peça de todos os lados e no nome para abrir o arqui
 </tr>
 </table>
 
+## Com movimentos
+
+![Os cinco chibis atacando, defendendo e soltando poder](../previas/luta_chibis.webp)
+
+A pasta [`animados`](animados) tem os mesmos cinco personagens com esqueleto e quatro movimentos: parado em guarda (`idle`), ataque com jab, direto e chute (`attack`), defesa (`defend`) e poder (`power`). Cabelo, capa, panos e brincos se mexem junto.
+
+| Personagem | Arquivo |
+| --- | --- |
+| Chibi bárbaro | [`animados/chibi_barbaro.glb`](animados/chibi_barbaro.glb) |
+| Chibi cavaleiro do raio | [`animados/chibi_cavaleiro_do_raio.glb`](animados/chibi_cavaleiro_do_raio.glb) |
+| Chibi cavaleiro do gelo | [`animados/chibi_cavaleiro_do_gelo.glb`](animados/chibi_cavaleiro_do_gelo.glb) |
+| Chibi serpente | [`animados/chibi_serpente.glb`](animados/chibi_serpente.glb) |
+| Chibi vulcão | [`animados/chibi_vulcao.glb`](animados/chibi_vulcao.glb) |
+
+O código para usar no jogo está em [Movimentos de luta](../feito_pelo_claude/COMO_USAR.md#movimentos-de-luta).
+
 ## Ainda não feitas
 
 - Chibi dourado

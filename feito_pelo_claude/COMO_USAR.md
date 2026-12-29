@@ -8,6 +8,8 @@ Os GLB são glTF 2.0 comuns, sem compressão especial. Foram abertos e conferido
 - [Boné, viseira, gorro e capacete](#boné-viseira-gorro-e-capacete)
 - [Dados de cada movimento](#dados-de-cada-movimento)
 - [Movimentos](#movimentos)
+- [Movimentos de luta](#movimentos-de-luta)
+- [Pôr os movimentos em outro personagem](#pôr-os-movimentos-em-outro-personagem)
 - [Rosto](#rosto)
 - [Sprites](#sprites)
 
@@ -74,6 +76,8 @@ func tocar(nome: String, repete := false) -> void:
 
 Os atletas olham para +Z. Para virar um deles para um ponto, use `atleta.look_at(ponto, Vector3.UP, true)`.
 
+O Godot importa os movimentos com 30 quadros por segundo. Para um soco ou um chute bater no instante certo, use 60: em Project Settings, aba Import Defaults, escolha Scene e mude Animation > FPS. Depois importe os arquivos de novo.
+
 ## Medidas e encaixes
 
 - 1 unidade é 1 metro. +Y é para cima.
@@ -134,8 +138,15 @@ Em `pacote.json`, e também dentro do próprio GLB, cada movimento traz os núme
 | `altura` | altura do salto, que já está no osso `root` |
 | `altura_sugerida` | movimentos só de voo do snow, como `grab`, `spin` e `flip`: ficam no nível do chão, e o jogo sobe o atleta mais ou menos essa altura |
 | `giro`, `inclinacao` | nas curvas, graus por segundo e graus de inclinação |
+| `golpes`, `pontos_golpes` | no ataque de luta, o instante e o lugar do jab, do direto e do chute |
+| `guarda_de`, `guarda_ate` | na defesa, entre quais instantes os braços protegem. `contato` é quando ele absorve o golpe, e `abre`, quando solta a guarda |
+| `carrega_de`, `solta_poder`, `poder_ate` | no poder, começo da carga, disparo e fim do disparo |
+| `ponto_poder` | o ponto entre as mãos de onde o poder sai |
+| `passos` | instantes em que um pé pisa no chão, para o som |
 
 ## Movimentos
+
+**Luta:** `idle`, `attack`, `defend`, `power`.
 
 **Futebol:** `idle`, `idle_olhar`, `walk`, `jog`, `run`, `sprint`, `strafe_left`, `strafe_right`, `run_back`, `shot`, `shot_left`, `penalty_kick`, `pass_short`, `pass_lob`, `volley`, `bicycle_kick`, `header`, `chest_control`, `juggle`, `knee_juggle`, `slide_tackle`, `throw_in`, `fall_hit`, `get_up`, `hands_on_hips`, `protest`, `hands_on_head`, `sad`, `clap`, `wave`, `celebrate`, `celebrate_fist`, `celebrate_point_sky`, `celebrate_knee_slide`, `celebrate_flip`, `celebrate_cartwheel`, `celebrate_dance`, `celebrate_trophy`, `gk_idle`, `gk_side_left`, `gk_side_right`, `gk_dive_left`, `gk_dive_right`, `gk_catch`, `gk_hold`, `gk_throw`, `gk_drop_kick`.
 
@@ -146,6 +157,108 @@ Em `pacote.json`, e também dentro do próprio GLB, cada movimento traz os núme
 **Snow:** `walk`, `run`, `idle`, `glide`, `carveLeft`, `carveRight`, `brake`, `tuck`, `jumpCharge`, `takeoff`, `airIdle`, `grab`, `spin`, `flip`, `landSoft`, `landHard`, `grind`, `push`, `hit`, `fall`, `recover`, `victory`, `defeat`, `liftIdle`, `liftEnter`, `liftExit`, `jump360`, `jumpFlip`, `jumpGrab`.
 
 O `pacote.json` traz o nome em português de cada um, a duração e se o movimento roda em ciclo.
+
+## Movimentos de luta
+
+Os dez lutadores de [`personagens_anime/animados`](../personagens_anime/animados) e [`personagens_chibi/animados`](../personagens_chibi/animados) têm quatro movimentos: `idle` (parado em guarda), `attack` (jab, direto e chute), `defend` (defesa) e `power` (soltar poder). Todos começam e terminam na mesma pose, então emendam um no outro sem pulo.
+
+```js
+// three.js
+const lutador = await loader.loadAsync('personagens_chibi/animados/chibi_serpente.glb');
+lutador.scene.traverse(m => { if (m.isMesh) { m.castShadow = true; m.frustumCulled = false; } });
+scene.add(lutador.scene);
+
+const mixer = new THREE.AnimationMixer(lutador.scene);
+const acao = nome => mixer.clipAction(THREE.AnimationClip.findByName(lutador.animations, nome));
+let atual = acao('idle').play();
+
+function golpear(nome) {                          // 'attack', 'defend' ou 'power'
+  if (atual !== acao('idle')) return;             // espera o golpe anterior acabar
+  const golpe = acao(nome).reset().setLoop(THREE.LoopOnce);
+  golpe.clampWhenFinished = true;
+  atual = golpe.crossFadeFrom(atual, 0.08).play();
+}
+mixer.addEventListener('finished', () => {        // acabou o golpe: volta para a guarda
+  atual = acao('idle').reset().crossFadeFrom(atual, 0.15).play();
+});
+// a cada quadro: mixer.update(segundosDesdeOUltimoQuadro)
+```
+
+O instante e o lugar de cada golpe vêm dentro do arquivo. O ponto é medido a partir dos pés do lutador:
+
+```js
+const { golpes, pontos_golpes } = THREE.AnimationClip.findByName(lutador.animations, 'attack').userData;
+// golpes = [0.215, 0.45, 0.775] segundos: jab, direto e chute
+const ondeAcerta = lutador.scene.localToWorld(new THREE.Vector3(...pontos_golpes[0]));
+```
+
+No Godot, carregue o arquivo como os atletas e use a mesma função `tocar`: `tocar("idle", true)`, `tocar("attack")`.
+
+## Pôr os movimentos em outro personagem
+
+O personagem precisa ter esqueleto. São reconhecidos os nomes de osso do Unreal, Mixamo, Unity/VRM, Blender (Rigify), 3ds Max (Biped), Character Creator, Tripo e Meshy. O tamanho, a pose original (braços em T ou em A) e a direção para onde ele olha são acertados sozinhos.
+
+### No three.js
+
+Chame logo depois de carregar, antes de tocar qualquer movimento nele:
+
+```js
+import { inserirMovimentos } from './feito_pelo_claude/ferramentas/inserir_movimentos.js';
+
+const heroi = await loader.loadAsync('meu_personagem.glb');
+const luta = await loader.loadAsync('feito_pelo_claude/animacoes/luta.glb');
+heroi.animations.push(...inserirMovimentos(THREE, heroi.scene, luta));
+```
+
+Se ele já tiver um movimento com o mesmo nome, como `idle`, ponha um texto na frente dos novos: `inserirMovimentos(THREE, heroi.scene, luta, { prefixo: 'luta_' })`.
+
+Funciona com qualquer arquivo da pasta `animacoes/`. Os lutadores, por exemplo, podem andar, correr e comemorar com os movimentos do futebol:
+
+```js
+const futebol = await loader.loadAsync('feito_pelo_claude/animacoes/futebol.glb');
+lutador.animations.push(...inserirMovimentos(THREE, lutador.scene, futebol, { nomes: ['walk', 'run', 'celebrate'] }));
+```
+
+### Gravar dentro do GLB
+
+Serve para qualquer programa que abra GLB. Foi testado no Godot e no Blender. Precisa do [Node.js](https://nodejs.org).
+
+```bash
+cd feito_pelo_claude/ferramentas
+npm install
+node inserir_no_glb.mjs meu_personagem.glb ../animacoes/luta.glb meu_personagem_com_luta.glb
+```
+
+O arquivo original não muda. Se o personagem já tiver um movimento com o mesmo nome, o novo entra com o nome do arquivo na frente, como `luta_idle`.
+
+### Entre os atletas, no Godot
+
+Os atletas usam o mesmo esqueleto de `animacoes/`, então basta copiar a lista de movimentos:
+
+```gdscript
+func emprestar(atleta: Node3D, arquivo: String, nome: String) -> void:
+	var de: Node3D = load(arquivo).instantiate()
+	var origem: AnimationPlayer = de.find_child("AnimationPlayer")
+	var destino: AnimationPlayer = atleta.find_child("AnimationPlayer")
+	var esqueleto := destino.get_node(destino.root_node).get_path_to(atleta.find_child("Skeleton3D"))
+	var lista := AnimationLibrary.new()
+	for m in origem.get_animation_list():
+		var a: Animation = origem.get_animation(m).duplicate()
+		for i in a.get_track_count():
+			a.track_set_path(i, "%s:%s" % [esqueleto, a.track_get_path(i).get_concatenated_subnames()])
+		lista.add_animation(m, a)
+	destino.add_animation_library(nome, lista)
+	de.free()
+
+# emprestar(atleta, "res://feito_pelo_claude/animacoes/luta.glb", "luta")
+# tocar("luta/attack")
+```
+
+### Cuidados
+
+- Em personagem de cabeça grande e braço curto, use `luta_chibi.glb` no lugar de `luta.glb`. Assim a mão não entra no rosto.
+- Personagem sem esqueleto não aceita movimento. É preciso fazer o rig antes, no Blender ou no Mixamo, por exemplo.
+- Capa, casaco e cabelo só balançam nos lutadores da pasta `animados`. Em outro personagem, essas partes acompanham o corpo.
 
 ## Rosto
 

@@ -16,6 +16,22 @@ Clique na imagem para ver a peça de todos os lados e no nome para abrir o arqui
 </tr>
 </table>
 
+## Com movimentos
+
+![Os cinco guerreiros atacando, defendendo e soltando poder](../previas/luta_anime.webp)
+
+A pasta [`animados`](animados) tem os mesmos cinco guerreiros com esqueleto e quatro movimentos: parado em guarda (`idle`), ataque com jab, direto e chute (`attack`), defesa (`defend`) e poder (`power`). Cabelo, casaco e cordas do cinto se mexem junto.
+
+| Personagem | Arquivo |
+| --- | --- |
+| Guerreiro dourado | [`animados/guerreiro_dourado.glb`](animados/guerreiro_dourado.glb) |
+| Guerreiro flamejante | [`animados/guerreiro_flamejante.glb`](animados/guerreiro_flamejante.glb) |
+| Guerreiro do raio | [`animados/guerreiro_do_raio.glb`](animados/guerreiro_do_raio.glb) |
+| Guerreiro sombrio | [`animados/guerreiro_sombrio.glb`](animados/guerreiro_sombrio.glb) |
+| Guerreiro solar | [`animados/guerreiro_solar.glb`](animados/guerreiro_solar.glb) |
+
+O código para usar no jogo está em [Movimentos de luta](../feito_pelo_claude/COMO_USAR.md#movimentos-de-luta).
+
 ## Ainda não feitas
 
 - Arqueiro do vento
