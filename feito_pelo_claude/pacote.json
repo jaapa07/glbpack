@@ -7328,6 +7328,889 @@
       1.256,
       1.163
      ]
+    },
+    {
+     "nome": "run",
+     "rotulo": "Correr em guarda",
+     "segundos": 0.5,
+     "repete": true,
+     "usa": [],
+     "velocidade": 2.04,
+     "passos": [
+      0.02,
+      0.27
+     ]
+    },
+    {
+     "nome": "walk",
+     "rotulo": "Andar em guarda",
+     "segundos": 0.633,
+     "repete": true,
+     "usa": [],
+     "velocidade": 0.8,
+     "passos": [
+      0.02,
+      0.34
+     ]
+    },
+    {
+     "nome": "hit",
+     "rotulo": "Levar golpe",
+     "segundos": 0.567,
+     "repete": false,
+     "usa": [],
+     "contato": 0.0
+    },
+    {
+     "nome": "hit2",
+     "rotulo": "Levar golpe forte",
+     "segundos": 0.617,
+     "repete": false,
+     "usa": [],
+     "contato": 0.0
+    },
+    {
+     "nome": "fall",
+     "rotulo": "Cair",
+     "segundos": 1.25,
+     "repete": false,
+     "usa": [],
+     "contato": 0.0,
+     "no_ar": [
+      0.09,
+      0.445
+     ],
+     "chao": [
+      0.445,
+      0.665
+     ]
+    },
+    {
+     "nome": "rise",
+     "rotulo": "Levantar",
+     "segundos": 1.1,
+     "repete": false,
+     "usa": [],
+     "passos": [
+      0.605,
+      0.88
+     ]
+    },
+    {
+     "nome": "win",
+     "rotulo": "Comemorar",
+     "segundos": 3.2,
+     "repete": false,
+     "usa": [],
+     "repete_de": 0.98,
+     "passos": [
+      0.625
+     ]
+    },
+    {
+     "nome": "dash",
+     "rotulo": "Investida",
+     "segundos": 0.5,
+     "repete": false,
+     "usa": [],
+     "desliza": [
+      0.03,
+      0.31
+     ],
+     "passos": [
+      0.085,
+      0.43
+     ]
+    },
+    {
+     "nome": "stun",
+     "rotulo": "Tonto",
+     "segundos": 1.6,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "cai_costas",
+     "rotulo": "Cair de costas",
+     "segundos": 0.833,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.071
+    },
+    {
+     "nome": "cai_torce",
+     "rotulo": "Cair girando",
+     "segundos": 0.967,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.439
+    },
+    {
+     "nome": "escorrega",
+     "rotulo": "Escorregar",
+     "segundos": 0.967,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.755,
+     "passos": [
+      0.2
+     ]
+    },
+    {
+     "nome": "levanta_costas",
+     "rotulo": "Levantar, estando de costas",
+     "segundos": 1.15,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.723,
+     "passos": [
+      0.633,
+      0.633,
+      0.95
+     ]
+    },
+    {
+     "nome": "tropeco",
+     "rotulo": "Tropeçar",
+     "segundos": 0.95,
+     "repete": false,
+     "usa": [],
+     "avanco": 1.82,
+     "passos": [
+      0.283,
+      0.533,
+      0.683
+     ]
+    },
+    {
+     "nome": "tonto",
+     "rotulo": "Tonto, cambaleando",
+     "segundos": 2.1,
+     "repete": true,
+     "usa": [],
+     "passos": [
+      1.733
+     ]
+    },
+    {
+     "nome": "recuo",
+     "rotulo": "Pulo para trás",
+     "segundos": 0.333,
+     "repete": false,
+     "usa": [],
+     "avanco": -0.641,
+     "passos": [
+      0.25
+     ]
+    },
+    {
+     "nome": "mortal",
+     "rotulo": "Mortal",
+     "segundos": 0.633,
+     "repete": false,
+     "usa": [],
+     "avanco": -1.368
+    },
+    {
+     "nome": "corre",
+     "rotulo": "Correr",
+     "segundos": 0.533,
+     "repete": true,
+     "usa": [],
+     "avanco": 2.697,
+     "passos": [
+      0.083,
+      0.417
+     ]
+    },
+    {
+     "nome": "parado",
+     "rotulo": "Parado, guarda baixa",
+     "segundos": 2.15,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "passo",
+     "rotulo": "Passo para a frente",
+     "segundos": 1.05,
+     "repete": true,
+     "usa": [],
+     "avanco": 1.055,
+     "lado": -0.165,
+     "passos": [
+      0.0
+     ]
+    },
+    {
+     "nome": "passo_tras",
+     "rotulo": "Passo para trás",
+     "segundos": 1.05,
+     "repete": true,
+     "usa": [],
+     "avanco": -1.351,
+     "lado": -0.125,
+     "passos": [
+      0.1,
+      0.15,
+      0.517,
+      0.833
+     ]
+    },
+    {
+     "nome": "passo_lado",
+     "rotulo": "Passo de lado",
+     "segundos": 0.617,
+     "repete": true,
+     "usa": [],
+     "avanco": -0.074,
+     "lado": 0.465
+    },
+    {
+     "nome": "vence",
+     "rotulo": "Comemorar com calma",
+     "segundos": 4.5,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.061
+    },
+    {
+     "nome": "jab",
+     "rotulo": "Jab",
+     "segundos": 0.383,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.075,
+     "contato": 0.128,
+     "golpes": [
+      0.128
+     ],
+     "pontos_golpes": [
+      [
+       -0.024,
+       1.403,
+       0.899
+      ]
+     ],
+     "ossos_golpes": [
+      "hand_l"
+     ],
+     "passos": [
+      0.233
+     ]
+    },
+    {
+     "nome": "umdois",
+     "rotulo": "Jab e direto",
+     "segundos": 0.567,
+     "repete": false,
+     "usa": [],
+     "avanco": -0.017,
+     "contato": 0.111,
+     "golpes": [
+      0.111,
+      0.344
+     ],
+     "pontos_golpes": [
+      [
+       -0.018,
+       1.522,
+       0.753
+      ],
+      [
+       -0.069,
+       1.517,
+       0.822
+      ]
+     ],
+     "ossos_golpes": [
+      "hand_l",
+      "hand_r"
+     ]
+    },
+    {
+     "nome": "circular",
+     "rotulo": "Chute circular alto",
+     "segundos": 0.717,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.654,
+     "contato": 0.303,
+     "golpes": [
+      0.303
+     ],
+     "pontos_golpes": [
+      [
+       -0.106,
+       1.486,
+       0.871
+      ]
+     ],
+     "ossos_golpes": [
+      "foot_r"
+     ]
+    },
+    {
+     "nome": "frontal",
+     "rotulo": "Chute frontal",
+     "segundos": 0.583,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.784,
+     "contato": 0.269,
+     "golpes": [
+      0.269
+     ],
+     "pontos_golpes": [
+      [
+       0.058,
+       1.353,
+       0.868
+      ]
+     ],
+     "ossos_golpes": [
+      "foot_r"
+     ],
+     "passos": [
+      0.533
+     ]
+    },
+    {
+     "nome": "giratorio",
+     "rotulo": "Chute giratório no ar",
+     "segundos": 0.8,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.856,
+     "contato": 0.38,
+     "golpes": [
+      0.38,
+      0.513
+     ],
+     "pontos_golpes": [
+      [
+       -0.605,
+       0.956,
+       0.692
+      ],
+      [
+       -1.05,
+       1.857,
+       0.653
+      ]
+     ],
+     "ossos_golpes": [
+      "foot_r",
+      "foot_l"
+     ],
+     "passos": [
+      0.1,
+      0.617
+     ]
+    },
+    {
+     "nome": "baixo",
+     "rotulo": "Chute baixo",
+     "segundos": 0.433,
+     "repete": false,
+     "usa": [],
+     "avanco": -0.107,
+     "contato": 0.183,
+     "golpes": [
+      0.183
+     ],
+     "pontos_golpes": [
+      [
+       0.054,
+       0.409,
+       0.823
+      ]
+     ],
+     "ossos_golpes": [
+      "foot_r"
+     ],
+     "passos": [
+      0.1
+     ]
+    },
+    {
+     "nome": "lateral",
+     "rotulo": "Chute lateral",
+     "segundos": 0.7,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.618,
+     "contato": 0.305,
+     "golpes": [
+      0.305
+     ],
+     "pontos_golpes": [
+      [
+       -0.018,
+       1.395,
+       0.988
+      ]
+     ],
+     "ossos_golpes": [
+      "foot_r"
+     ],
+     "passos": [
+      0.167
+     ]
+    },
+    {
+     "nome": "voadora",
+     "rotulo": "Voadora",
+     "segundos": 0.617,
+     "repete": false,
+     "usa": [],
+     "avanco": 1.743,
+     "contato": 0.306,
+     "golpes": [
+      0.306
+     ],
+     "pontos_golpes": [
+      [
+       -0.516,
+       1.587,
+       1.044
+      ]
+     ],
+     "ossos_golpes": [
+      "foot_r"
+     ],
+     "passos": [
+      0.1,
+      0.383,
+      0.483
+     ]
+    },
+    {
+     "nome": "estocada",
+     "rotulo": "Soco longo",
+     "segundos": 0.717,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.747,
+     "contato": 0.329,
+     "golpes": [
+      0.329
+     ],
+     "pontos_golpes": [
+      [
+       0.036,
+       1.266,
+       0.838
+      ]
+     ],
+     "ossos_golpes": [
+      "hand_r"
+     ],
+     "passos": [
+      0.367
+     ]
+    },
+    {
+     "nome": "borboleta",
+     "rotulo": "Chute borboleta",
+     "segundos": 0.783,
+     "repete": false,
+     "usa": [],
+     "avanco": 1.048,
+     "lado": 1.113,
+     "contato": 0.341,
+     "golpes": [
+      0.341,
+      0.416
+     ],
+     "pontos_golpes": [
+      [
+       -0.867,
+       1.364,
+       0.209
+      ],
+      [
+       0.237,
+       0.249,
+       0.081
+      ]
+     ],
+     "ossos_golpes": [
+      "foot_l",
+      "foot_r"
+     ],
+     "passos": [
+      0.1,
+      0.45,
+      0.633
+     ]
+    },
+    {
+     "nome": "martelo",
+     "rotulo": "Martelo com a mão",
+     "segundos": 0.867,
+     "repete": false,
+     "usa": [],
+     "contato": 0.558,
+     "golpes": [
+      0.558
+     ],
+     "pontos_golpes": [
+      [
+       0.047,
+       0.967,
+       0.842
+      ]
+     ],
+     "ossos_golpes": [
+      "hand_r"
+     ]
+    },
+    {
+     "nome": "martelao",
+     "rotulo": "Martelo com as duas mãos",
+     "segundos": 0.983,
+     "repete": false,
+     "usa": [],
+     "avanco": -0.113,
+     "contato": 0.489,
+     "golpes": [
+      0.489,
+      0.489
+     ],
+     "pontos_golpes": [
+      [
+       0.326,
+       0.662,
+       0.78
+      ],
+      [
+       -0.046,
+       0.742,
+       0.922
+      ]
+     ],
+     "ossos_golpes": [
+      "hand_l",
+      "hand_r"
+     ]
+    },
+    {
+     "nome": "cruzado",
+     "rotulo": "Cruzado",
+     "segundos": 0.45,
+     "repete": false,
+     "usa": [],
+     "avanco": -0.085,
+     "contato": 0.164,
+     "golpes": [
+      0.164
+     ],
+     "pontos_golpes": [
+      [
+       -0.104,
+       1.594,
+       0.616
+      ]
+     ],
+     "ossos_golpes": [
+      "hand_l"
+     ]
+    },
+    {
+     "nome": "gorila",
+     "rotulo": "Bater no peito",
+     "segundos": 1.9,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.022,
+     "passos": [
+      0.367
+     ]
+    },
+    {
+     "nome": "abaixa",
+     "rotulo": "Abaixar e desviar",
+     "segundos": 0.733,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.087
+    },
+    {
+     "nome": "arranca",
+     "rotulo": "Arrancada",
+     "segundos": 0.367,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.58
+    },
+    {
+     "nome": "cai_frente",
+     "rotulo": "Cair de frente",
+     "segundos": 0.917,
+     "repete": false,
+     "usa": [],
+     "avanco": -0.197
+    },
+    {
+     "nome": "cura",
+     "rotulo": "Recuperar forças",
+     "segundos": 2.4,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "direto",
+     "rotulo": "Direto",
+     "segundos": 0.467,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.038,
+     "contato": 0.169,
+     "golpes": [
+      0.169
+     ],
+     "pontos_golpes": [
+      [
+       0.162,
+       1.376,
+       0.929
+      ]
+     ],
+     "ossos_golpes": [
+      "hand_r"
+     ]
+    },
+    {
+     "nome": "estrela",
+     "rotulo": "Estrela",
+     "segundos": 0.667,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.345,
+     "passos": [
+      0.483,
+      0.633
+     ]
+    },
+    {
+     "nome": "freia",
+     "rotulo": "Frear",
+     "segundos": 0.733,
+     "repete": false,
+     "usa": [],
+     "avanco": 1.327,
+     "passos": [
+      0.033,
+      0.2
+     ]
+    },
+    {
+     "nome": "ganchao",
+     "rotulo": "Gancho forte",
+     "segundos": 0.7,
+     "repete": false,
+     "usa": [],
+     "avanco": -0.022,
+     "contato": 0.37,
+     "golpes": [
+      0.37
+     ],
+     "pontos_golpes": [
+      [
+       0.013,
+       1.684,
+       0.627
+      ]
+     ],
+     "ossos_golpes": [
+      "hand_r"
+     ]
+    },
+    {
+     "nome": "gancho",
+     "rotulo": "Gancho",
+     "segundos": 0.617,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.56,
+     "contato": 0.271,
+     "golpes": [
+      0.271
+     ],
+     "pontos_golpes": [
+      [
+       -0.305,
+       1.661,
+       0.719
+      ]
+     ],
+     "ossos_golpes": [
+      "hand_r"
+     ],
+     "passos": [
+      0.483
+     ]
+    },
+    {
+     "nome": "ginga",
+     "rotulo": "Gingar",
+     "segundos": 1.867,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "guarda2",
+     "rotulo": "Guarda, em movimento",
+     "segundos": 1.983,
+     "repete": true,
+     "usa": [],
+     "passos": [
+      0.05,
+      0.417,
+      1.0,
+      1.55,
+      1.867
+     ]
+    },
+    {
+     "nome": "joelhada",
+     "rotulo": "Joelhada",
+     "segundos": 0.483,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.018,
+     "contato": 0.199,
+     "golpes": [
+      0.199
+     ],
+     "pontos_golpes": [
+      [
+       -0.043,
+       1.072,
+       0.483
+      ]
+     ],
+     "ossos_golpes": [
+      "calf_r"
+     ]
+    },
+    {
+     "nome": "levanta_bruco",
+     "rotulo": "Levantar, estando de bruços",
+     "segundos": 1.0,
+     "repete": false,
+     "usa": [],
+     "avanco": -0.983,
+     "passos": [
+      0.333,
+      0.75
+     ]
+    },
+    {
+     "nome": "medio",
+     "rotulo": "Chute médio",
+     "segundos": 0.6,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.113,
+     "contato": 0.304,
+     "golpes": [
+      0.304
+     ],
+     "pontos_golpes": [
+      [
+       0.034,
+       1.032,
+       0.907
+      ]
+     ],
+     "ossos_golpes": [
+      "foot_r"
+     ]
+    },
+    {
+     "nome": "pulo",
+     "rotulo": "Pulo",
+     "segundos": 0.8,
+     "repete": false,
+     "usa": [],
+     "avanco": 2.135,
+     "altura_sugerida": 0.688,
+     "passos": [
+      0.533,
+      0.55,
+      0.667
+     ]
+    },
+    {
+     "nome": "relaxado",
+     "rotulo": "Parado, relaxado",
+     "segundos": 3.467,
+     "repete": true,
+     "usa": []
+    },
+    {
+     "nome": "rola",
+     "rotulo": "Rolamento",
+     "segundos": 0.667,
+     "repete": false,
+     "usa": [],
+     "avanco": 2.511,
+     "passos": [
+      0.483,
+      0.617
+     ]
+    },
+    {
+     "nome": "salto",
+     "rotulo": "Pulo para a frente",
+     "segundos": 0.8,
+     "repete": false,
+     "usa": [],
+     "avanco": 1.139,
+     "altura_sugerida": 0.155,
+     "passos": [
+      0.533,
+      0.583
+     ]
+    },
+    {
+     "nome": "trote",
+     "rotulo": "Trote",
+     "segundos": 0.7,
+     "repete": true,
+     "usa": [],
+     "avanco": 2.484,
+     "passos": [
+      0.35,
+      0.683
+     ]
+    },
+    {
+     "nome": "faca",
+     "rotulo": "Golpe de mão",
+     "segundos": 0.7,
+     "repete": false,
+     "usa": [],
+     "avanco": 0.605,
+     "contato": 0.36,
+     "golpes": [
+      0.36
+     ],
+     "pontos_golpes": [
+      [
+       0.061,
+       1.301,
+       0.506
+      ]
+     ],
+     "ossos_golpes": [
+      "hand_l"
+     ],
+     "passos": [
+      0.4
+     ]
     }
    ]
   },
@@ -9185,6 +10068,74 @@
     "attack",
     "defend",
     "power"
+   ]
+  },
+  {
+   "esporte": "luta",
+   "personagem": "guerreiro_sombrio",
+   "arquivo": "animacoes/luta_sombrio.glb",
+   "movimentos": [
+    "idle",
+    "attack",
+    "defend",
+    "power",
+    "run",
+    "walk",
+    "hit",
+    "hit2",
+    "fall",
+    "rise",
+    "win",
+    "dash",
+    "stun",
+    "cai_costas",
+    "cai_torce",
+    "escorrega",
+    "levanta_costas",
+    "tropeco",
+    "tonto",
+    "recuo",
+    "mortal",
+    "corre",
+    "parado",
+    "passo",
+    "passo_tras",
+    "passo_lado",
+    "vence",
+    "jab",
+    "umdois",
+    "circular",
+    "frontal",
+    "giratorio",
+    "baixo",
+    "lateral",
+    "voadora",
+    "estocada",
+    "borboleta",
+    "martelo",
+    "martelao",
+    "cruzado",
+    "gorila",
+    "abaixa",
+    "arranca",
+    "cai_frente",
+    "cura",
+    "direto",
+    "estrela",
+    "freia",
+    "ganchao",
+    "gancho",
+    "ginga",
+    "guarda2",
+    "joelhada",
+    "levanta_bruco",
+    "medio",
+    "pulo",
+    "relaxado",
+    "rola",
+    "salto",
+    "trote",
+    "faca"
    ]
   }
  ],

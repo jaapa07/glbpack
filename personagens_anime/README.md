@@ -30,6 +30,10 @@ A pasta [`animados`](animados) tem os mesmos cinco guerreiros com esqueleto e qu
 | Guerreiro sombrio | [`animados/guerreiro_sombrio.glb`](animados/guerreiro_sombrio.glb) |
 | Guerreiro solar | [`animados/guerreiro_solar.glb`](animados/guerreiro_solar.glb) |
 
+O Guerreiro sombrio tem mais 57 movimentos, 61 no total: socos, chutes, corrida, pulos, esquivas e quedas. Veja a [lista completa](../feito_pelo_claude/animacoes/README.md#luta-guerreiro-sombrio).
+
+![Dez dos movimentos do Guerreiro sombrio](../previas/luta_sombrio.webp)
+
 O código para usar no jogo está em [Movimentos de luta](../feito_pelo_claude/COMO_USAR.md#movimentos-de-luta).
 
 ## Ainda não feitas

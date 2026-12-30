@@ -1,6 +1,6 @@
 # Movimentos
 
-126 movimentos sem personagem, só com o esqueleto. Servem para pôr em outro personagem ou para carregar os movimentos uma vez só. O passo a passo está em [Pôr os movimentos em outro personagem](../COMO_USAR.md#pôr-os-movimentos-em-outro-personagem).
+187 movimentos sem personagem, só com o esqueleto. Servem para pôr em outro personagem ou para carregar os movimentos uma vez só. O passo a passo está em [Pôr os movimentos em outro personagem](../COMO_USAR.md#pôr-os-movimentos-em-outro-personagem).
 
 ## [Luta](luta.glb)
 
@@ -12,6 +12,113 @@
 | Soltar poder | `power` | 4,3 s | não |
 
 Para personagem de cabeça grande e braço curto, use [`luta_chibi.glb`](luta_chibi.glb): são os mesmos quatro movimentos, ajustados para esse corpo.
+
+## [Luta: Guerreiro sombrio](luta_sombrio.glb)
+
+![Dez dos movimentos do Guerreiro sombrio](../../previas/luta_sombrio.webp)
+
+61 movimentos: os quatro de `luta.glb`, no corpo dele, e mais 57. Como usar o avanço e a altura dos pulos está em [Os 61 movimentos do Guerreiro sombrio](../COMO_USAR.md#os-61-movimentos-do-guerreiro-sombrio).
+
+### Os quatro básicos
+
+| Movimento | Nome no arquivo | Duração | Em ciclo |
+| --- | --- | --- | --- |
+| Parado em guarda | `idle` | 3,2 s | sim |
+| Ataque: jab, direto e chute | `attack` | 2,0 s | não |
+| Defesa | `defend` | 2,5 s | não |
+| Soltar poder | `power` | 4,3 s | não |
+
+### Socos e golpes de mão
+
+| Movimento | Nome no arquivo | Duração | Em ciclo |
+| --- | --- | --- | --- |
+| Jab | `jab` | 0,4 s | não |
+| Direto | `direto` | 0,5 s | não |
+| Jab e direto | `umdois` | 0,6 s | não |
+| Cruzado | `cruzado` | 0,5 s | não |
+| Gancho | `gancho` | 0,6 s | não |
+| Gancho forte | `ganchao` | 0,7 s | não |
+| Soco longo | `estocada` | 0,7 s | não |
+| Golpe de mão | `faca` | 0,7 s | não |
+| Martelo com a mão | `martelo` | 0,9 s | não |
+| Martelo com as duas mãos | `martelao` | 1,0 s | não |
+
+### Chutes e joelhada
+
+| Movimento | Nome no arquivo | Duração | Em ciclo |
+| --- | --- | --- | --- |
+| Chute baixo | `baixo` | 0,4 s | não |
+| Chute médio | `medio` | 0,6 s | não |
+| Chute frontal | `frontal` | 0,6 s | não |
+| Chute lateral | `lateral` | 0,7 s | não |
+| Chute circular alto | `circular` | 0,7 s | não |
+| Joelhada | `joelhada` | 0,5 s | não |
+| Chute giratório no ar | `giratorio` | 0,8 s | não |
+| Voadora | `voadora` | 0,6 s | não |
+| Chute borboleta | `borboleta` | 0,8 s | não |
+
+### Parado
+
+| Movimento | Nome no arquivo | Duração | Em ciclo |
+| --- | --- | --- | --- |
+| Parado, guarda baixa | `parado` | 2,2 s | sim |
+| Guarda, em movimento | `guarda2` | 2,0 s | sim |
+| Gingar | `ginga` | 1,9 s | sim |
+| Parado, relaxado | `relaxado` | 3,5 s | sim |
+| Recuperar forças | `cura` | 2,4 s | sim |
+| Bater no peito | `gorila` | 1,9 s | não |
+
+### Andar e correr
+
+| Movimento | Nome no arquivo | Duração | Em ciclo |
+| --- | --- | --- | --- |
+| Andar em guarda | `walk` | 0,6 s | sim |
+| Passo para a frente | `passo` | 1,1 s | sim |
+| Passo para trás | `passo_tras` | 1,1 s | sim |
+| Passo de lado | `passo_lado` | 0,6 s | sim |
+| Trote | `trote` | 0,7 s | sim |
+| Correr em guarda | `run` | 0,5 s | sim |
+| Correr | `corre` | 0,5 s | sim |
+| Arrancada | `arranca` | 0,4 s | não |
+| Frear | `freia` | 0,7 s | não |
+| Investida | `dash` | 0,5 s | não |
+
+### Pulos e esquivas
+
+| Movimento | Nome no arquivo | Duração | Em ciclo |
+| --- | --- | --- | --- |
+| Pulo | `pulo` | 0,8 s | não |
+| Pulo para a frente | `salto` | 0,8 s | não |
+| Pulo para trás | `recuo` | 0,3 s | não |
+| Mortal | `mortal` | 0,6 s | não |
+| Estrela | `estrela` | 0,7 s | não |
+| Rolamento | `rola` | 0,7 s | não |
+| Abaixar e desviar | `abaixa` | 0,7 s | não |
+
+### Levar golpe, cair e levantar
+
+| Movimento | Nome no arquivo | Duração | Em ciclo |
+| --- | --- | --- | --- |
+| Levar golpe | `hit` | 0,6 s | não |
+| Levar golpe forte | `hit2` | 0,6 s | não |
+| Tonto | `stun` | 1,6 s | sim |
+| Tonto, cambaleando | `tonto` | 2,1 s | sim |
+| Tropeçar | `tropeco` | 1,0 s | não |
+| Escorregar | `escorrega` | 1,0 s | não |
+| Cair | `fall` | 1,3 s | não |
+| Cair de costas | `cai_costas` | 0,8 s | não |
+| Cair girando | `cai_torce` | 1,0 s | não |
+| Cair de frente | `cai_frente` | 0,9 s | não |
+| Levantar | `rise` | 1,1 s | não |
+| Levantar, estando de costas | `levanta_costas` | 1,2 s | não |
+| Levantar, estando de bruços | `levanta_bruco` | 1,0 s | não |
+
+### Vitória
+
+| Movimento | Nome no arquivo | Duração | Em ciclo |
+| --- | --- | --- | --- |
+| Comemorar | `win` | 3,2 s | não |
+| Comemorar com calma | `vence` | 4,5 s | não |
 
 ## [Futebol](futebol.glb)
 

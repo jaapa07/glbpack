@@ -9,7 +9,7 @@ Personagens realistas, itens, cenários, movimentos e sprites de futebol, tênis
 | [`personagens`](personagens) | 18 pessoas em GLB, com esqueleto, rosto e movimentos |
 | [`itens`](itens) | 27 itens: bolas, raquetes, skates, pranchas, capacetes, taça |
 | [`cenarios`](cenarios) | 50 peças: campo, gol, quadras, rampas, montanha, pinheiros, teleférico |
-| [`animacoes`](animacoes) | 126 movimentos sem personagem: um arquivo por esporte e um de luta |
+| [`animacoes`](animacoes) | 187 movimentos sem personagem: um arquivo por esporte e três de luta |
 | [`ferramentas`](ferramentas) | Põe os movimentos em outro personagem que tenha esqueleto |
 | [`sprites`](sprites) | Personagens, itens e cenários em PNG com fundo transparente |
 | [`leve`](leve) | Os mesmos modelos em versão menor, para celular |

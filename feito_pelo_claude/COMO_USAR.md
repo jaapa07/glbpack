@@ -194,6 +194,22 @@ const ondeAcerta = lutador.scene.localToWorld(new THREE.Vector3(...pontos_golpes
 
 No Godot, carregue o arquivo como os atletas e use a mesma função `tocar`: `tocar("idle", true)`, `tocar("attack")`.
 
+### Os 61 movimentos do Guerreiro sombrio
+
+[`guerreiro_sombrio.glb`](../personagens_anime/animados/guerreiro_sombrio.glb) tem os quatro movimentos acima e mais 57: socos, chutes, corrida, pulos, esquivas, quedas e comemoração. A lista completa está em [Movimentos](animacoes/README.md#luta-guerreiro-sombrio). Para usar em outro personagem, pegue [`luta_sombrio.glb`](animacoes/luta_sombrio.glb).
+
+Os quatro de antes emendam sem pulo porque começam e terminam na mesma pose. Os novos não: troque de um para outro com uma passagem de 0,1 a 0,2 segundo (`crossFadeFrom`).
+
+Nos movimentos que saem do lugar, o personagem fica parado e o caminho vem nos dados, em metros, um número a cada 1/60 de segundo: `curva_avanco` (para a frente), `curva_lado` (para a esquerda dele) e `curva_altura` (nos pulos). Assim o jogo decide se ele anda ou não:
+
+```js
+const { curva_avanco, curva_lado, curva_altura } = clipe.userData;
+const i = Math.min(Math.round(acao.time * 60), Math.round(clipe.duration * 60));
+lutador.scene.position.set(x0 + (curva_lado?.[i] ?? 0), curva_altura?.[i] ?? 0, z0 + (curva_avanco?.[i] ?? 0));  // olhando para +Z
+```
+
+Num personagem de outro tamanho, multiplique esses números pela altura dele dividida por 1,92. Nos golpes, `ossos_golpes` diz qual mão, pé ou joelho acerta em cada instante de `golpes`. Em `pacote.json`, `avanco`, `lado` e `altura_sugerida` trazem só o total de cada curva.
+
 ## Pôr os movimentos em outro personagem
 
 O personagem precisa ter esqueleto. São reconhecidos os nomes de osso do Unreal, Mixamo, Unity/VRM, Blender (Rigify), 3ds Max (Biped), Character Creator, Tripo e Meshy. O tamanho, a pose original (braços em T ou em A) e a direção para onde ele olha são acertados sozinhos.
@@ -257,6 +273,7 @@ func emprestar(atleta: Node3D, arquivo: String, nome: String) -> void:
 ### Cuidados
 
 - Em personagem de cabeça grande e braço curto, use `luta_chibi.glb` no lugar de `luta.glb`. Assim a mão não entra no rosto.
+- `luta_sombrio.glb` não mexe nos dedos: se o seu personagem tem dedos, a mão fica como veio no arquivo dele.
 - Personagem sem esqueleto não aceita movimento. É preciso fazer o rig antes, no Blender ou no Mixamo, por exemplo.
 - Capa, casaco e cabelo só balançam nos lutadores da pasta `animados`. Em outro personagem, essas partes acompanham o corpo.
 
