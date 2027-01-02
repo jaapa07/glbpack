@@ -8,6 +8,7 @@ Set 3D em GLB, separado por tipo. Abra a pasta para ver cada peça com imagem, n
 | [`personagens_chibi`](personagens_chibi) | Versões em miniatura, de cabeça grande, paradas e com golpes animados | 5 de 11 |
 | [`personagens_reais`](personagens_reais) | Pessoas em estilo realista | 2 de 2 |
 | [`personagens_explorer`](personagens_explorer) | Os cinco heróis do jogo Explorer | 5 de 5 |
+| [`personagens_artist`](personagens_artist) | Personagens do jogo The Magical Artist | 4 de 4 |
 | [`cenario`](cenario) | Peças realistas para montar o ambiente: banco, lata de lixo, luminária e caixa | 4 de 6 |
 | [`armas`](armas) | Armas, amuletos e braçais dos personagens de anime | 21 de 21 |
 | [`objetos`](objetos) | Roupas e objetos realistas do dia a dia | 12 de 19 |
@@ -52,6 +53,13 @@ Com ataque, defesa e poder: [`personagens_chibi/animados`](personagens_chibi#com
 <a href="personagens_explorer"><img src="previas/mini/lis_arqueira.jpg" width="130" alt="Lis, arqueira" title="Lis, arqueira"></a>
 <a href="personagens_explorer"><img src="previas/mini/celeste_maga.jpg" width="130" alt="Celeste, maga" title="Celeste, maga"></a>
 <a href="personagens_explorer"><img src="previas/mini/caio_espadachim.jpg" width="130" alt="Caio, espadachim" title="Caio, espadachim"></a>
+
+## [Personagens do The Magical Artist](personagens_artist)
+
+<a href="personagens_artist"><img src="previas/mini/escultor.jpg" width="130" alt="O Escultor" title="O Escultor"></a>
+<a href="personagens_artist"><img src="previas/mini/freya_raposa.jpg" width="130" alt="Freya, raposa" title="Freya, raposa"></a>
+<a href="personagens_artist"><img src="previas/mini/sigrid_ninja.jpg" width="130" alt="Sigrid, ninja" title="Sigrid, ninja"></a>
+<a href="personagens_artist"><img src="previas/mini/dylan_navegador.jpg" width="130" alt="Dylan, navegador" title="Dylan, navegador"></a>
 
 ## [Cenário](cenario)
 
@@ -130,10 +138,10 @@ Com ataque, defesa e poder: [`personagens_chibi/animados`](personagens_chibi#com
 
 ## Como usar
 
-- Cada arquivo tem material PBR e textura embutida (2048 × 2048).
+- Cada arquivo tem material PBR e textura embutida (2048 × 2048; nos personagens do The Magical Artist, 4096 × 4096).
 - Medidas em metros, eixo Y para cima, frente virada para +Z, origem no chão e no centro.
 - Os lutadores anime e chibi têm duas versões: parada, na própria pasta, e com esqueleto e golpes, na pasta `animados`. Veja [Movimentos de luta](feito_pelo_claude/COMO_USAR.md#movimentos-de-luta).
-- Os personagens reais e os do Explorer ainda não têm esqueleto nem animação. Para animar, é preciso fazer o rig antes (Blender, por exemplo).
+- Os personagens reais, os do Explorer e os do The Magical Artist ainda não têm esqueleto nem animação. Para animar, é preciso fazer o rig antes (Blender, por exemplo).
 - As armas vêm separadas dos personagens, que ficam de mãos livres, em pose neutra.
 - Peças em par (adagas sombrias, manoplas da fera, lâminas esmeralda, tênis de couro, tênis branco) têm dois nós, `_1` e `_2`, que podem ser usados separados.
 - Os personagens de esporte já têm esqueleto, rosto e movimentos: veja [COMO_USAR.md](feito_pelo_claude/COMO_USAR.md).
@@ -150,6 +158,6 @@ cena.add(guerreiro);
 
 Arte gerada com FLUX.2 klein 4B (Apache 2.0), fundo removido com BiRefNet (MIT), forma 3D gerada com TripoSG (MIT) e textura projetada da arte na malha.
 
-Os personagens do Explorer são exceção: vieram prontos do Tripo, com malha e texturas próprias.
+Os personagens do Explorer e os do The Magical Artist são exceção: vieram prontos do Tripo, com malha e texturas próprias.
 
 As pastas de esporte também são exceção: a origem de cada peça está em [LICENCAS.md](feito_pelo_claude/LICENCAS.md) e em [`gratis_da_internet`](gratis_da_internet).
